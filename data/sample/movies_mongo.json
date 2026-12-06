@@ -1,0 +1,9301 @@
+[
+  {
+    "movieId": 1,
+    "title": "Toy Story",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Comedy",
+      "Fantasy"
+    ],
+    "year": 1995,
+    "imdbId": "0114709",
+    "tmdbId": 862
+  },
+  {
+    "movieId": 2,
+    "title": "Jumanji",
+    "genres": [
+      "Adventure",
+      "Children",
+      "Fantasy"
+    ],
+    "year": 1995,
+    "imdbId": "0113497",
+    "tmdbId": 8844
+  },
+  {
+    "movieId": 3,
+    "title": "Grumpier Old Men",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 1995,
+    "imdbId": "0113228",
+    "tmdbId": 15602
+  },
+  {
+    "movieId": 6,
+    "title": "Heat",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "year": 1995,
+    "imdbId": "0113277",
+    "tmdbId": 949
+  },
+  {
+    "movieId": 7,
+    "title": "Sabrina",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 1995,
+    "imdbId": "0114319",
+    "tmdbId": 11860
+  },
+  {
+    "movieId": 19,
+    "title": "Ace Ventura: When Nature Calls",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1995,
+    "imdbId": "0112281",
+    "tmdbId": 9273
+  },
+  {
+    "movieId": 22,
+    "title": "Copycat",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 1995,
+    "imdbId": "0112722",
+    "tmdbId": 1710
+  },
+  {
+    "movieId": 27,
+    "title": "Now and Then",
+    "genres": [
+      "Children",
+      "Drama"
+    ],
+    "year": 1995,
+    "imdbId": "0114011",
+    "tmdbId": 9263
+  },
+  {
+    "movieId": 28,
+    "title": "Persuasion",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "year": 1995,
+    "imdbId": "0114117",
+    "tmdbId": 17015
+  },
+  {
+    "movieId": 32,
+    "title": "Twelve Monkeys (a.k.a. 12 Monkeys)",
+    "genres": [
+      "Mystery",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 1995,
+    "imdbId": "0114746",
+    "tmdbId": 63
+  },
+  {
+    "movieId": 34,
+    "title": "Babe",
+    "genres": [
+      "Children",
+      "Drama"
+    ],
+    "year": 1995,
+    "imdbId": "0112431",
+    "tmdbId": 9598
+  },
+  {
+    "movieId": 47,
+    "title": "Seven (a.k.a. Se7en)",
+    "genres": [
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 1995,
+    "imdbId": "0114369",
+    "tmdbId": 807
+  },
+  {
+    "movieId": 48,
+    "title": "Pocahontas",
+    "genres": [
+      "Animation",
+      "Children",
+      "Drama",
+      "Musical",
+      "Romance"
+    ],
+    "year": 1995,
+    "imdbId": "0114148",
+    "tmdbId": 10530
+  },
+  {
+    "movieId": 50,
+    "title": "Usual Suspects, The",
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 1995,
+    "imdbId": "0114814",
+    "tmdbId": 629
+  },
+  {
+    "movieId": 62,
+    "title": "Mr. Holland's Opus",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1995,
+    "imdbId": "0113862",
+    "tmdbId": 2054
+  },
+  {
+    "movieId": 70,
+    "title": "From Dusk Till Dawn",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Horror",
+      "Thriller"
+    ],
+    "year": 1996,
+    "imdbId": "0116367",
+    "tmdbId": 755
+  },
+  {
+    "movieId": 76,
+    "title": "Screamers",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 1995,
+    "imdbId": "0114367",
+    "tmdbId": 9102
+  },
+  {
+    "movieId": 78,
+    "title": "Crossing Guard, The",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 1995,
+    "imdbId": "0112744",
+    "tmdbId": 27526
+  },
+  {
+    "movieId": 87,
+    "title": "Dunston Checks In",
+    "genres": [
+      "Children",
+      "Comedy"
+    ],
+    "year": 1996,
+    "imdbId": "0116151",
+    "tmdbId": 17414
+  },
+  {
+    "movieId": 101,
+    "title": "Bottle Rocket",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Crime",
+      "Romance"
+    ],
+    "year": 1996,
+    "imdbId": "0115734",
+    "tmdbId": 13685
+  },
+  {
+    "movieId": 104,
+    "title": "Happy Gilmore",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1996,
+    "imdbId": "0116483",
+    "tmdbId": 9614
+  },
+  {
+    "movieId": 110,
+    "title": "Braveheart",
+    "genres": [
+      "Action",
+      "Drama",
+      "War"
+    ],
+    "year": 1995,
+    "imdbId": "0112573",
+    "tmdbId": 197
+  },
+  {
+    "movieId": 144,
+    "title": "Brothers McMullen, The",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1995,
+    "imdbId": "0112585",
+    "tmdbId": 16388
+  },
+  {
+    "movieId": 150,
+    "title": "Apollo 13",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "IMAX"
+    ],
+    "year": 1995,
+    "imdbId": "0112384",
+    "tmdbId": 568
+  },
+  {
+    "movieId": 151,
+    "title": "Rob Roy",
+    "genres": [
+      "Action",
+      "Drama",
+      "Romance",
+      "War"
+    ],
+    "year": 1995,
+    "imdbId": "0114287",
+    "tmdbId": 11780
+  },
+  {
+    "movieId": 152,
+    "title": "Addiction, The",
+    "genres": [
+      "Drama",
+      "Horror"
+    ],
+    "year": 1995,
+    "imdbId": "0112288",
+    "tmdbId": 34996
+  },
+  {
+    "movieId": 153,
+    "title": "Batman Forever",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Crime"
+    ],
+    "year": 1995,
+    "imdbId": "0112462",
+    "tmdbId": 414
+  },
+  {
+    "movieId": 157,
+    "title": "Canadian Bacon",
+    "genres": [
+      "Comedy",
+      "War"
+    ],
+    "year": 1995,
+    "imdbId": "0109370",
+    "tmdbId": 1775
+  },
+  {
+    "movieId": 162,
+    "title": "Crumb",
+    "genres": [
+      "Documentary"
+    ],
+    "year": 1994,
+    "imdbId": "0109508",
+    "tmdbId": 26564
+  },
+  {
+    "movieId": 163,
+    "title": "Desperado",
+    "genres": [
+      "Action",
+      "Romance",
+      "Western"
+    ],
+    "year": 1995,
+    "imdbId": "0112851",
+    "tmdbId": 8068
+  },
+  {
+    "movieId": 180,
+    "title": "Mallrats",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 1995,
+    "imdbId": "0113749",
+    "tmdbId": 2293
+  },
+  {
+    "movieId": 193,
+    "title": "Showgirls",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1995,
+    "imdbId": "0114436",
+    "tmdbId": 10802
+  },
+  {
+    "movieId": 195,
+    "title": "Something to Talk About",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 1995,
+    "imdbId": "0114496",
+    "tmdbId": 18402
+  },
+  {
+    "movieId": 216,
+    "title": "Billy Madison",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1995,
+    "imdbId": "0112508",
+    "tmdbId": 11017
+  },
+  {
+    "movieId": 223,
+    "title": "Clerks",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1994,
+    "imdbId": "0109445",
+    "tmdbId": 2292
+  },
+  {
+    "movieId": 227,
+    "title": "Drop Zone",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "year": 1994,
+    "imdbId": "0109676",
+    "tmdbId": 4954
+  },
+  {
+    "movieId": 231,
+    "title": "Dumb & Dumber (Dumb and Dumber)",
+    "genres": [
+      "Adventure",
+      "Comedy"
+    ],
+    "year": 1994,
+    "imdbId": "0109686",
+    "tmdbId": 8467
+  },
+  {
+    "movieId": 232,
+    "title": "Eat Drink Man Woman (Yin shi nan nu)",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 1994,
+    "imdbId": "0111797",
+    "tmdbId": 10451
+  },
+  {
+    "movieId": 235,
+    "title": "Ed Wood",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 1994,
+    "imdbId": "0109707",
+    "tmdbId": 522
+  },
+  {
+    "movieId": 253,
+    "title": "Interview with the Vampire: The Vampire Chronicles",
+    "genres": [
+      "Drama",
+      "Horror"
+    ],
+    "year": 1994,
+    "imdbId": "0110148",
+    "tmdbId": 628
+  },
+  {
+    "movieId": 260,
+    "title": "Star Wars: Episode IV - A New Hope",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "year": 1977,
+    "imdbId": "0076759",
+    "tmdbId": 11
+  },
+  {
+    "movieId": 281,
+    "title": "Nobody's Fool",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 1994,
+    "imdbId": "0110684",
+    "tmdbId": 11593
+  },
+  {
+    "movieId": 296,
+    "title": "Pulp Fiction",
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 1994,
+    "imdbId": "0110912",
+    "tmdbId": 680
+  },
+  {
+    "movieId": 299,
+    "title": "Priest",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1994,
+    "imdbId": "0110889",
+    "tmdbId": 40156
+  },
+  {
+    "movieId": 316,
+    "title": "Stargate",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "year": 1994,
+    "imdbId": "0111282",
+    "tmdbId": 2164
+  },
+  {
+    "movieId": 318,
+    "title": "Shawshank Redemption, The",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "year": 1994,
+    "imdbId": "0111161",
+    "tmdbId": 278
+  },
+  {
+    "movieId": 327,
+    "title": "Tank Girl",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "year": 1995,
+    "imdbId": "0114614",
+    "tmdbId": 9067
+  },
+  {
+    "movieId": 333,
+    "title": "Tommy Boy",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1995,
+    "imdbId": "0114694",
+    "tmdbId": 11381
+  },
+  {
+    "movieId": 339,
+    "title": "While You Were Sleeping",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 1995,
+    "imdbId": "0114924",
+    "tmdbId": 2064
+  },
+  {
+    "movieId": 344,
+    "title": "Ace Ventura: Pet Detective",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1994,
+    "imdbId": "0109040",
+    "tmdbId": 3049
+  },
+  {
+    "movieId": 349,
+    "title": "Clear and Present Danger",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 1994,
+    "imdbId": "0109444",
+    "tmdbId": 9331
+  },
+  {
+    "movieId": 356,
+    "title": "Forrest Gump",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance",
+      "War"
+    ],
+    "year": 1994,
+    "imdbId": "0109830",
+    "tmdbId": 13
+  },
+  {
+    "movieId": 357,
+    "title": "Four Weddings and a Funeral",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 1994,
+    "imdbId": "0109831",
+    "tmdbId": 712
+  },
+  {
+    "movieId": 362,
+    "title": "Jungle Book, The",
+    "genres": [
+      "Adventure",
+      "Children",
+      "Romance"
+    ],
+    "year": 1994,
+    "imdbId": "0110213",
+    "tmdbId": 10714
+  },
+  {
+    "movieId": 367,
+    "title": "Mask, The",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime",
+      "Fantasy"
+    ],
+    "year": 1994,
+    "imdbId": "0110475",
+    "tmdbId": 854
+  },
+  {
+    "movieId": 376,
+    "title": "River Wild, The",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "year": 1994,
+    "imdbId": "0110997",
+    "tmdbId": 8987
+  },
+  {
+    "movieId": 377,
+    "title": "Speed",
+    "genres": [
+      "Action",
+      "Romance",
+      "Thriller"
+    ],
+    "year": 1994,
+    "imdbId": "0111257",
+    "tmdbId": 1637
+  },
+  {
+    "movieId": 387,
+    "title": "Low Down Dirty Shame, A",
+    "genres": [
+      "Action",
+      "Comedy"
+    ],
+    "year": 1994,
+    "imdbId": "0110399",
+    "tmdbId": 26352
+  },
+  {
+    "movieId": 412,
+    "title": "Age of Innocence, The",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1993,
+    "imdbId": "0106226",
+    "tmdbId": 10436
+  },
+  {
+    "movieId": 423,
+    "title": "Blown Away",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "year": 1994,
+    "imdbId": "0109303",
+    "tmdbId": 178
+  },
+  {
+    "movieId": 432,
+    "title": "City Slickers II: The Legend of Curly's Gold",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Western"
+    ],
+    "year": 1994,
+    "imdbId": "0109439",
+    "tmdbId": 11310
+  },
+  {
+    "movieId": 435,
+    "title": "Coneheads",
+    "genres": [
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "year": 1993,
+    "imdbId": "0106598",
+    "tmdbId": 9612
+  },
+  {
+    "movieId": 440,
+    "title": "Dave",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 1993,
+    "imdbId": "0106673",
+    "tmdbId": 11566
+  },
+  {
+    "movieId": 441,
+    "title": "Dazed and Confused",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1993,
+    "imdbId": "0106677",
+    "tmdbId": 9571
+  },
+  {
+    "movieId": 442,
+    "title": "Demolition Man",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "year": 1993,
+    "imdbId": "0106697",
+    "tmdbId": 9739
+  },
+  {
+    "movieId": 454,
+    "title": "Firm, The",
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "year": 1993,
+    "imdbId": "0106918",
+    "tmdbId": 37233
+  },
+  {
+    "movieId": 457,
+    "title": "Fugitive, The",
+    "genres": [
+      "Thriller"
+    ],
+    "year": 1993,
+    "imdbId": "0106977",
+    "tmdbId": 5503
+  },
+  {
+    "movieId": 480,
+    "title": "Jurassic Park",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 1993,
+    "imdbId": "0107290",
+    "tmdbId": 329
+  },
+  {
+    "movieId": 485,
+    "title": "Last Action Hero",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "year": 1993,
+    "imdbId": "0107362",
+    "tmdbId": 9593
+  },
+  {
+    "movieId": 497,
+    "title": "Much Ado About Nothing",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 1993,
+    "imdbId": "0107616",
+    "tmdbId": 11971
+  },
+  {
+    "movieId": 500,
+    "title": "Mrs. Doubtfire",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 1993,
+    "imdbId": "0107614",
+    "tmdbId": 788
+  },
+  {
+    "movieId": 514,
+    "title": "Ref, The",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1994,
+    "imdbId": "0110955",
+    "tmdbId": 10872
+  },
+  {
+    "movieId": 516,
+    "title": "Renaissance Man",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 1994,
+    "imdbId": "0110971",
+    "tmdbId": 11858
+  },
+  {
+    "movieId": 519,
+    "title": "RoboCop 3",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 1993,
+    "imdbId": "0107978",
+    "tmdbId": 5550
+  },
+  {
+    "movieId": 520,
+    "title": "Robin Hood: Men in Tights",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1993,
+    "imdbId": "0107977",
+    "tmdbId": 8005
+  },
+  {
+    "movieId": 523,
+    "title": "Ruby in Paradise",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1993,
+    "imdbId": "0108000",
+    "tmdbId": 47889
+  },
+  {
+    "movieId": 527,
+    "title": "Schindler's List",
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "year": 1993,
+    "imdbId": "0108052",
+    "tmdbId": 424
+  },
+  {
+    "movieId": 535,
+    "title": "Short Cuts",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1993,
+    "imdbId": "0108122",
+    "tmdbId": 695
+  },
+  {
+    "movieId": 539,
+    "title": "Sleepless in Seattle",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 1993,
+    "imdbId": "0108160",
+    "tmdbId": 858
+  },
+  {
+    "movieId": 543,
+    "title": "So I Married an Axe Murderer",
+    "genres": [
+      "Comedy",
+      "Romance",
+      "Thriller"
+    ],
+    "year": 1993,
+    "imdbId": "0108174",
+    "tmdbId": 10442
+  },
+  {
+    "movieId": 551,
+    "title": "Nightmare Before Christmas, The",
+    "genres": [
+      "Animation",
+      "Children",
+      "Fantasy",
+      "Musical"
+    ],
+    "year": 1993,
+    "imdbId": "0107688",
+    "tmdbId": 9479
+  },
+  {
+    "movieId": 552,
+    "title": "Three Musketeers, The",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Romance"
+    ],
+    "year": 1993,
+    "imdbId": "0108333",
+    "tmdbId": 10057
+  },
+  {
+    "movieId": 553,
+    "title": "Tombstone",
+    "genres": [
+      "Action",
+      "Drama",
+      "Western"
+    ],
+    "year": 1993,
+    "imdbId": "0108358",
+    "tmdbId": 11969
+  },
+  {
+    "movieId": 577,
+    "title": "Andre",
+    "genres": [
+      "Adventure",
+      "Children",
+      "Drama"
+    ],
+    "year": 1994,
+    "imdbId": "0109120",
+    "tmdbId": 21352
+  },
+  {
+    "movieId": 586,
+    "title": "Home Alone",
+    "genres": [
+      "Children",
+      "Comedy"
+    ],
+    "year": 1990,
+    "imdbId": "0099785",
+    "tmdbId": 771
+  },
+  {
+    "movieId": 588,
+    "title": "Aladdin",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Comedy",
+      "Musical"
+    ],
+    "year": 1992,
+    "imdbId": "0103639",
+    "tmdbId": 812
+  },
+  {
+    "movieId": 590,
+    "title": "Dances with Wolves",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Western"
+    ],
+    "year": 1990,
+    "imdbId": "0099348",
+    "tmdbId": 581
+  },
+  {
+    "movieId": 592,
+    "title": "Batman",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "year": 1989,
+    "imdbId": "0096895",
+    "tmdbId": 268
+  },
+  {
+    "movieId": 593,
+    "title": "Silence of the Lambs, The",
+    "genres": [
+      "Crime",
+      "Horror",
+      "Thriller"
+    ],
+    "year": 1991,
+    "imdbId": "0102926",
+    "tmdbId": 274
+  },
+  {
+    "movieId": 594,
+    "title": "Snow White and the Seven Dwarfs",
+    "genres": [
+      "Animation",
+      "Children",
+      "Drama",
+      "Fantasy",
+      "Musical"
+    ],
+    "year": 1937,
+    "imdbId": "0029583",
+    "tmdbId": 408
+  },
+  {
+    "movieId": 595,
+    "title": "Beauty and the Beast",
+    "genres": [
+      "Animation",
+      "Children",
+      "Fantasy",
+      "Musical",
+      "Romance",
+      "IMAX"
+    ],
+    "year": 1991,
+    "imdbId": "0101414",
+    "tmdbId": 10020
+  },
+  {
+    "movieId": 596,
+    "title": "Pinocchio",
+    "genres": [
+      "Animation",
+      "Children",
+      "Fantasy",
+      "Musical"
+    ],
+    "year": 1940,
+    "imdbId": "0032910",
+    "tmdbId": 10895
+  },
+  {
+    "movieId": 608,
+    "title": "Fargo",
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 1996,
+    "imdbId": "0116282",
+    "tmdbId": 275
+  },
+  {
+    "movieId": 628,
+    "title": "Primal Fear",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 1996,
+    "imdbId": "0117381",
+    "tmdbId": 1592
+  },
+  {
+    "movieId": 637,
+    "title": "Sgt. Bilko",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1996,
+    "imdbId": "0117608",
+    "tmdbId": 9099
+  },
+  {
+    "movieId": 647,
+    "title": "Courage Under Fire",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "War"
+    ],
+    "year": 1996,
+    "imdbId": "0115956",
+    "tmdbId": 10684
+  },
+  {
+    "movieId": 648,
+    "title": "Mission: Impossible",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 1996,
+    "imdbId": "0117060",
+    "tmdbId": 954
+  },
+  {
+    "movieId": 653,
+    "title": "Dragonheart",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "year": 1996,
+    "imdbId": "0116136",
+    "tmdbId": 8840
+  },
+  {
+    "movieId": 661,
+    "title": "James and the Giant Peach",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Fantasy",
+      "Musical"
+    ],
+    "year": 1996,
+    "imdbId": "0116683",
+    "tmdbId": 10539
+  },
+  {
+    "movieId": 665,
+    "title": "Underground",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "War"
+    ],
+    "year": 1995,
+    "imdbId": "0114787",
+    "tmdbId": 11902
+  },
+  {
+    "movieId": 673,
+    "title": "Space Jam",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Comedy",
+      "Fantasy",
+      "Sci-Fi"
+    ],
+    "year": 1996,
+    "imdbId": "0117705",
+    "tmdbId": 2300
+  },
+  {
+    "movieId": 707,
+    "title": "Mulholland Falls",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 1996,
+    "imdbId": "0117107",
+    "tmdbId": 10990
+  },
+  {
+    "movieId": 711,
+    "title": "Flipper",
+    "genres": [
+      "Adventure",
+      "Children"
+    ],
+    "year": 1996,
+    "imdbId": "0116322",
+    "tmdbId": 36355
+  },
+  {
+    "movieId": 733,
+    "title": "Rock, The",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "year": 1996,
+    "imdbId": "0117500",
+    "tmdbId": 9802
+  },
+  {
+    "movieId": 736,
+    "title": "Twister",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Romance",
+      "Thriller"
+    ],
+    "year": 1996,
+    "imdbId": "0117998",
+    "tmdbId": 664
+  },
+  {
+    "movieId": 750,
+    "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+    "genres": [
+      "Comedy",
+      "War"
+    ],
+    "year": 1964,
+    "imdbId": "0057012",
+    "tmdbId": 935
+  },
+  {
+    "movieId": 762,
+    "title": "Striptease",
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "year": 1996,
+    "imdbId": "0117765",
+    "tmdbId": 9879
+  },
+  {
+    "movieId": 778,
+    "title": "Trainspotting",
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Drama"
+    ],
+    "year": 1996,
+    "imdbId": "0117951",
+    "tmdbId": 627
+  },
+  {
+    "movieId": 780,
+    "title": "Independence Day (a.k.a. ID4)",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 1996,
+    "imdbId": "0116629",
+    "tmdbId": 602
+  },
+  {
+    "movieId": 788,
+    "title": "Nutty Professor, The",
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Romance",
+      "Sci-Fi"
+    ],
+    "year": 1996,
+    "imdbId": "0117218",
+    "tmdbId": 9327
+  },
+  {
+    "movieId": 802,
+    "title": "Phenomenon",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "year": 1996,
+    "imdbId": "0117333",
+    "tmdbId": 9294
+  },
+  {
+    "movieId": 804,
+    "title": "She's the One",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 1996,
+    "imdbId": "0117628",
+    "tmdbId": 11363
+  },
+  {
+    "movieId": 832,
+    "title": "Ransom",
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "year": 1996,
+    "imdbId": "0117438",
+    "tmdbId": 3595
+  },
+  {
+    "movieId": 833,
+    "title": "High School High",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1996,
+    "imdbId": "0116531",
+    "tmdbId": 9308
+  },
+  {
+    "movieId": 852,
+    "title": "Tin Cup",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 1996,
+    "imdbId": "0117918",
+    "tmdbId": 10478
+  },
+  {
+    "movieId": 858,
+    "title": "Godfather, The",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "year": 1972,
+    "imdbId": "0068646",
+    "tmdbId": 238
+  },
+  {
+    "movieId": 893,
+    "title": "Mother Night",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1996,
+    "imdbId": "0117093",
+    "tmdbId": 20318
+  },
+  {
+    "movieId": 909,
+    "title": "Apartment, The",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 1960,
+    "imdbId": "0053604",
+    "tmdbId": 284
+  },
+  {
+    "movieId": 910,
+    "title": "Some Like It Hot",
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "year": 1959,
+    "imdbId": "0053291",
+    "tmdbId": 239
+  },
+  {
+    "movieId": 914,
+    "title": "My Fair Lady",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Musical",
+      "Romance"
+    ],
+    "year": 1964,
+    "imdbId": "0058385",
+    "tmdbId": 11113
+  },
+  {
+    "movieId": 915,
+    "title": "Sabrina",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 1954,
+    "imdbId": "0047437",
+    "tmdbId": 6620
+  },
+  {
+    "movieId": 919,
+    "title": "Wizard of Oz, The",
+    "genres": [
+      "Adventure",
+      "Children",
+      "Fantasy",
+      "Musical"
+    ],
+    "year": 1939,
+    "imdbId": "0032138",
+    "tmdbId": 630
+  },
+  {
+    "movieId": 923,
+    "title": "Citizen Kane",
+    "genres": [
+      "Drama",
+      "Mystery"
+    ],
+    "year": 1941,
+    "imdbId": "0033467",
+    "tmdbId": 15
+  },
+  {
+    "movieId": 924,
+    "title": "2001: A Space Odyssey",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "year": 1968,
+    "imdbId": "0062622",
+    "tmdbId": 62
+  },
+  {
+    "movieId": 940,
+    "title": "Adventures of Robin Hood, The",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Romance"
+    ],
+    "year": 1938,
+    "imdbId": "0029843",
+    "tmdbId": 10907
+  },
+  {
+    "movieId": 943,
+    "title": "Ghost and Mrs. Muir, The",
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "year": 1947,
+    "imdbId": "0039420",
+    "tmdbId": 22292
+  },
+  {
+    "movieId": 954,
+    "title": "Mr. Smith Goes to Washington",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1939,
+    "imdbId": "0031679",
+    "tmdbId": 3083
+  },
+  {
+    "movieId": 969,
+    "title": "African Queen, The",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Romance",
+      "War"
+    ],
+    "year": 1951,
+    "imdbId": "0043265",
+    "tmdbId": 488
+  },
+  {
+    "movieId": 991,
+    "title": "Michael Collins",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1996,
+    "imdbId": "0117039",
+    "tmdbId": 1770
+  },
+  {
+    "movieId": 1009,
+    "title": "Escape to Witch Mountain",
+    "genres": [
+      "Adventure",
+      "Children",
+      "Fantasy"
+    ],
+    "year": 1975,
+    "imdbId": "0072951",
+    "tmdbId": 14821
+  },
+  {
+    "movieId": 1015,
+    "title": "Homeward Bound: The Incredible Journey",
+    "genres": [
+      "Adventure",
+      "Children",
+      "Drama"
+    ],
+    "year": 1993,
+    "imdbId": "0107131",
+    "tmdbId": 6878
+  },
+  {
+    "movieId": 1020,
+    "title": "Cool Runnings",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1993,
+    "imdbId": "0106611",
+    "tmdbId": 864
+  },
+  {
+    "movieId": 1023,
+    "title": "Winnie the Pooh and the Blustery Day",
+    "genres": [
+      "Animation",
+      "Children",
+      "Musical"
+    ],
+    "year": 1968,
+    "imdbId": "0063819",
+    "tmdbId": 81310
+  },
+  {
+    "movieId": 1024,
+    "title": "Three Caballeros, The",
+    "genres": [
+      "Animation",
+      "Children",
+      "Musical"
+    ],
+    "year": 1945,
+    "imdbId": "0038166",
+    "tmdbId": 15947
+  },
+  {
+    "movieId": 1025,
+    "title": "Sword in the Stone, The",
+    "genres": [
+      "Animation",
+      "Children",
+      "Fantasy",
+      "Musical"
+    ],
+    "year": 1963,
+    "imdbId": "0057546",
+    "tmdbId": 9078
+  },
+  {
+    "movieId": 1027,
+    "title": "Robin Hood: Prince of Thieves",
+    "genres": [
+      "Adventure",
+      "Drama"
+    ],
+    "year": 1991,
+    "imdbId": "0102798",
+    "tmdbId": 8367
+  },
+  {
+    "movieId": 1028,
+    "title": "Mary Poppins",
+    "genres": [
+      "Children",
+      "Comedy",
+      "Fantasy",
+      "Musical"
+    ],
+    "year": 1964,
+    "imdbId": "0058331",
+    "tmdbId": 433
+  },
+  {
+    "movieId": 1029,
+    "title": "Dumbo",
+    "genres": [
+      "Animation",
+      "Children",
+      "Drama",
+      "Musical"
+    ],
+    "year": 1941,
+    "imdbId": "0033563",
+    "tmdbId": 11360
+  },
+  {
+    "movieId": 1030,
+    "title": "Pete's Dragon",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Musical"
+    ],
+    "year": 1977,
+    "imdbId": "0076538",
+    "tmdbId": 11114
+  },
+  {
+    "movieId": 1031,
+    "title": "Bedknobs and Broomsticks",
+    "genres": [
+      "Adventure",
+      "Children",
+      "Musical"
+    ],
+    "year": 1971,
+    "imdbId": "0066817",
+    "tmdbId": 12335
+  },
+  {
+    "movieId": 1032,
+    "title": "Alice in Wonderland",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Fantasy",
+      "Musical"
+    ],
+    "year": 1951,
+    "imdbId": "0043274",
+    "tmdbId": 12092
+  },
+  {
+    "movieId": 1035,
+    "title": "Sound of Music, The",
+    "genres": [
+      "Musical",
+      "Romance"
+    ],
+    "year": 1965,
+    "imdbId": "0059742",
+    "tmdbId": 15121
+  },
+  {
+    "movieId": 1036,
+    "title": "Die Hard",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "year": 1988,
+    "imdbId": "0095016",
+    "tmdbId": 562
+  },
+  {
+    "movieId": 1042,
+    "title": "That Thing You Do!",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 1996,
+    "imdbId": "0117887",
+    "tmdbId": 9591
+  },
+  {
+    "movieId": 1047,
+    "title": "Long Kiss Goodnight, The",
+    "genres": [
+      "Action",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 1996,
+    "imdbId": "0116908",
+    "tmdbId": 11412
+  },
+  {
+    "movieId": 1049,
+    "title": "Ghost and the Darkness, The",
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "year": 1996,
+    "imdbId": "0116409",
+    "tmdbId": 10586
+  },
+  {
+    "movieId": 1060,
+    "title": "Swingers",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 1996,
+    "imdbId": "0117802",
+    "tmdbId": 10218
+  },
+  {
+    "movieId": 1073,
+    "title": "Willy Wonka & the Chocolate Factory",
+    "genres": [
+      "Children",
+      "Comedy",
+      "Fantasy",
+      "Musical"
+    ],
+    "year": 1971,
+    "imdbId": "0067992",
+    "tmdbId": 252
+  },
+  {
+    "movieId": 1080,
+    "title": "Monty Python's Life of Brian",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1979,
+    "imdbId": "0079470",
+    "tmdbId": 583
+  },
+  {
+    "movieId": 1082,
+    "title": "Candidate, The",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1972,
+    "imdbId": "0068334",
+    "tmdbId": 21711
+  },
+  {
+    "movieId": 1086,
+    "title": "Dial M for Murder",
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 1954,
+    "imdbId": "0046912",
+    "tmdbId": 521
+  },
+  {
+    "movieId": 1089,
+    "title": "Reservoir Dogs",
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 1992,
+    "imdbId": "0105236",
+    "tmdbId": 500
+  },
+  {
+    "movieId": 1090,
+    "title": "Platoon",
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "year": 1986,
+    "imdbId": "0091763",
+    "tmdbId": 792
+  },
+  {
+    "movieId": 1091,
+    "title": "Weekend at Bernie's",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1989,
+    "imdbId": "0098627",
+    "tmdbId": 8491
+  },
+  {
+    "movieId": 1092,
+    "title": "Basic Instinct",
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 1992,
+    "imdbId": "0103772",
+    "tmdbId": 402
+  },
+  {
+    "movieId": 1097,
+    "title": "E.T. the Extra-Terrestrial",
+    "genres": [
+      "Children",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "year": 1982,
+    "imdbId": "0083866",
+    "tmdbId": 601
+  },
+  {
+    "movieId": 1101,
+    "title": "Top Gun",
+    "genres": [
+      "Action",
+      "Romance"
+    ],
+    "year": 1986,
+    "imdbId": "0092099",
+    "tmdbId": 744
+  },
+  {
+    "movieId": 1127,
+    "title": "Abyss, The",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 1989,
+    "imdbId": "0096754",
+    "tmdbId": 2756
+  },
+  {
+    "movieId": 1136,
+    "title": "Monty Python and the Holy Grail",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "year": 1975,
+    "imdbId": "0071853",
+    "tmdbId": 762
+  },
+  {
+    "movieId": 1148,
+    "title": "Wallace & Gromit: The Wrong Trousers",
+    "genres": [
+      "Animation",
+      "Children",
+      "Comedy",
+      "Crime"
+    ],
+    "year": 1993,
+    "imdbId": "0108598",
+    "tmdbId": 531
+  },
+  {
+    "movieId": 1185,
+    "title": "My Left Foot",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1989,
+    "imdbId": "0097937",
+    "tmdbId": 10161
+  },
+  {
+    "movieId": 1186,
+    "title": "Sex, Lies, and Videotape",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1989,
+    "imdbId": "0098724",
+    "tmdbId": 1412
+  },
+  {
+    "movieId": 1188,
+    "title": "Strictly Ballroom",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 1992,
+    "imdbId": "0105488",
+    "tmdbId": 10409
+  },
+  {
+    "movieId": 1193,
+    "title": "One Flew Over the Cuckoo's Nest",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1975,
+    "imdbId": "0073486",
+    "tmdbId": 510
+  },
+  {
+    "movieId": 1194,
+    "title": "Cheech and Chong's Up in Smoke",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1978,
+    "imdbId": "0078446",
+    "tmdbId": 11455
+  },
+  {
+    "movieId": 1196,
+    "title": "Star Wars: Episode V - The Empire Strikes Back",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "year": 1980,
+    "imdbId": "0080684",
+    "tmdbId": 1891
+  },
+  {
+    "movieId": 1197,
+    "title": "Princess Bride, The",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy",
+      "Romance"
+    ],
+    "year": 1987,
+    "imdbId": "0093779",
+    "tmdbId": 2493
+  },
+  {
+    "movieId": 1198,
+    "title": "Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark)",
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "year": 1981,
+    "imdbId": "0082971",
+    "tmdbId": 85
+  },
+  {
+    "movieId": 1199,
+    "title": "Brazil",
+    "genres": [
+      "Fantasy",
+      "Sci-Fi"
+    ],
+    "year": 1985,
+    "imdbId": "0088846",
+    "tmdbId": 68
+  },
+  {
+    "movieId": 1200,
+    "title": "Aliens",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "year": 1986,
+    "imdbId": "0090605",
+    "tmdbId": 679
+  },
+  {
+    "movieId": 1204,
+    "title": "Lawrence of Arabia",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "War"
+    ],
+    "year": 1962,
+    "imdbId": "0056172",
+    "tmdbId": 947
+  },
+  {
+    "movieId": 1206,
+    "title": "Clockwork Orange, A",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 1971,
+    "imdbId": "0066921",
+    "tmdbId": 185
+  },
+  {
+    "movieId": 1207,
+    "title": "To Kill a Mockingbird",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1962,
+    "imdbId": "0056592",
+    "tmdbId": 595
+  },
+  {
+    "movieId": 1208,
+    "title": "Apocalypse Now",
+    "genres": [
+      "Action",
+      "Drama",
+      "War"
+    ],
+    "year": 1979,
+    "imdbId": "0078788",
+    "tmdbId": 28
+  },
+  {
+    "movieId": 1210,
+    "title": "Star Wars: Episode VI - Return of the Jedi",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "year": 1983,
+    "imdbId": "0086190",
+    "tmdbId": 1892
+  },
+  {
+    "movieId": 1213,
+    "title": "Goodfellas",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "year": 1990,
+    "imdbId": "0099685",
+    "tmdbId": 769
+  },
+  {
+    "movieId": 1214,
+    "title": "Alien",
+    "genres": [
+      "Horror",
+      "Sci-Fi"
+    ],
+    "year": 1979,
+    "imdbId": "0078748",
+    "tmdbId": 348
+  },
+  {
+    "movieId": 1215,
+    "title": "Army of Darkness",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy",
+      "Horror"
+    ],
+    "year": 1993,
+    "imdbId": "0106308",
+    "tmdbId": 766
+  },
+  {
+    "movieId": 1219,
+    "title": "Psycho",
+    "genres": [
+      "Crime",
+      "Horror"
+    ],
+    "year": 1960,
+    "imdbId": "0054215",
+    "tmdbId": 539
+  },
+  {
+    "movieId": 1220,
+    "title": "Blues Brothers, The",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Musical"
+    ],
+    "year": 1980,
+    "imdbId": "0080455",
+    "tmdbId": 525
+  },
+  {
+    "movieId": 1222,
+    "title": "Full Metal Jacket",
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "year": 1987,
+    "imdbId": "0093058",
+    "tmdbId": 600
+  },
+  {
+    "movieId": 1224,
+    "title": "Henry V",
+    "genres": [
+      "Action",
+      "Drama",
+      "Romance",
+      "War"
+    ],
+    "year": 1989,
+    "imdbId": "0097499",
+    "tmdbId": 10705
+  },
+  {
+    "movieId": 1226,
+    "title": "Quiet Man, The",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "year": 1952,
+    "imdbId": "0045061",
+    "tmdbId": 3109
+  },
+  {
+    "movieId": 1228,
+    "title": "Raging Bull",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1980,
+    "imdbId": "0081398",
+    "tmdbId": 1578
+  },
+  {
+    "movieId": 1231,
+    "title": "Right Stuff, The",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1983,
+    "imdbId": "0086197",
+    "tmdbId": 9549
+  },
+  {
+    "movieId": 1234,
+    "title": "Sting, The",
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "year": 1973,
+    "imdbId": "0070735",
+    "tmdbId": 9277
+  },
+  {
+    "movieId": 1240,
+    "title": "Terminator, The",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 1984,
+    "imdbId": "0088247",
+    "tmdbId": 218
+  },
+  {
+    "movieId": 1246,
+    "title": "Dead Poets Society",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1989,
+    "imdbId": "0097165",
+    "tmdbId": 207
+  },
+  {
+    "movieId": 1247,
+    "title": "Graduate, The",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 1967,
+    "imdbId": "0061722",
+    "tmdbId": 37247
+  },
+  {
+    "movieId": 1252,
+    "title": "Chinatown",
+    "genres": [
+      "Crime",
+      "Film-Noir",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 1974,
+    "imdbId": "0071315",
+    "tmdbId": 829
+  },
+  {
+    "movieId": 1254,
+    "title": "Treasure of the Sierra Madre, The",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Western"
+    ],
+    "year": 1948,
+    "imdbId": "0040897",
+    "tmdbId": 3090
+  },
+  {
+    "movieId": 1256,
+    "title": "Duck Soup",
+    "genres": [
+      "Comedy",
+      "Musical",
+      "War"
+    ],
+    "year": 1933,
+    "imdbId": "0023969",
+    "tmdbId": 3063
+  },
+  {
+    "movieId": 1258,
+    "title": "Shining, The",
+    "genres": [
+      "Horror"
+    ],
+    "year": 1980,
+    "imdbId": "0081505",
+    "tmdbId": 694
+  },
+  {
+    "movieId": 1259,
+    "title": "Stand by Me",
+    "genres": [
+      "Adventure",
+      "Drama"
+    ],
+    "year": 1986,
+    "imdbId": "0092005",
+    "tmdbId": 235
+  },
+  {
+    "movieId": 1263,
+    "title": "Deer Hunter, The",
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "year": 1978,
+    "imdbId": "0077416",
+    "tmdbId": 11778
+  },
+  {
+    "movieId": 1265,
+    "title": "Groundhog Day",
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Romance"
+    ],
+    "year": 1993,
+    "imdbId": "0107048",
+    "tmdbId": 137
+  },
+  {
+    "movieId": 1270,
+    "title": "Back to the Future",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "year": 1985,
+    "imdbId": "0088763",
+    "tmdbId": 105
+  },
+  {
+    "movieId": 1275,
+    "title": "Highlander",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "year": 1986,
+    "imdbId": "0091203",
+    "tmdbId": 8009
+  },
+  {
+    "movieId": 1278,
+    "title": "Young Frankenstein",
+    "genres": [
+      "Comedy",
+      "Fantasy"
+    ],
+    "year": 1974,
+    "imdbId": "0072431",
+    "tmdbId": 3034
+  },
+  {
+    "movieId": 1282,
+    "title": "Fantasia",
+    "genres": [
+      "Animation",
+      "Children",
+      "Fantasy",
+      "Musical"
+    ],
+    "year": 1940,
+    "imdbId": "0032455",
+    "tmdbId": 756
+  },
+  {
+    "movieId": 1291,
+    "title": "Indiana Jones and the Last Crusade",
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "year": 1989,
+    "imdbId": "0097576",
+    "tmdbId": 89
+  },
+  {
+    "movieId": 1292,
+    "title": "Being There",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 1979,
+    "imdbId": "0078841",
+    "tmdbId": 10322
+  },
+  {
+    "movieId": 1293,
+    "title": "Gandhi",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1982,
+    "imdbId": "0083987",
+    "tmdbId": 783
+  },
+  {
+    "movieId": 1298,
+    "title": "Pink Floyd: The Wall",
+    "genres": [
+      "Drama",
+      "Musical"
+    ],
+    "year": 1982,
+    "imdbId": "0084503",
+    "tmdbId": 12104
+  },
+  {
+    "movieId": 1320,
+    "title": "Alien³ (a.k.a. Alien 3)",
+    "genres": [
+      "Action",
+      "Horror",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 1992,
+    "imdbId": "0103644",
+    "tmdbId": 8077
+  },
+  {
+    "movieId": 1333,
+    "title": "Birds, The",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "year": 1963,
+    "imdbId": "0056869",
+    "tmdbId": 571
+  },
+  {
+    "movieId": 1345,
+    "title": "Carrie",
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Horror",
+      "Thriller"
+    ],
+    "year": 1976,
+    "imdbId": "0074285",
+    "tmdbId": 7340
+  },
+  {
+    "movieId": 1348,
+    "title": "Nosferatu (Nosferatu, eine Symphonie des Grauens)",
+    "genres": [
+      "Horror"
+    ],
+    "year": 1922,
+    "imdbId": "0013442",
+    "tmdbId": 653
+  },
+  {
+    "movieId": 1359,
+    "title": "Jingle All the Way",
+    "genres": [
+      "Children",
+      "Comedy"
+    ],
+    "year": 1996,
+    "imdbId": "0116705",
+    "tmdbId": 9279
+  },
+  {
+    "movieId": 1361,
+    "title": "Paradise Lost: The Child Murders at Robin Hood Hills",
+    "genres": [
+      "Documentary"
+    ],
+    "year": 1996,
+    "imdbId": "0117293",
+    "tmdbId": 17204
+  },
+  {
+    "movieId": 1370,
+    "title": "Die Hard 2",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "year": 1990,
+    "imdbId": "0099423",
+    "tmdbId": 1573
+  },
+  {
+    "movieId": 1371,
+    "title": "Star Trek: The Motion Picture",
+    "genres": [
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "year": 1979,
+    "imdbId": "0079945",
+    "tmdbId": 152
+  },
+  {
+    "movieId": 1372,
+    "title": "Star Trek VI: The Undiscovered Country",
+    "genres": [
+      "Action",
+      "Mystery",
+      "Sci-Fi"
+    ],
+    "year": 1991,
+    "imdbId": "0102975",
+    "tmdbId": 174
+  },
+  {
+    "movieId": 1373,
+    "title": "Star Trek V: The Final Frontier",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "year": 1989,
+    "imdbId": "0098382",
+    "tmdbId": 172
+  },
+  {
+    "movieId": 1377,
+    "title": "Batman Returns",
+    "genres": [
+      "Action",
+      "Crime"
+    ],
+    "year": 1992,
+    "imdbId": "0103776",
+    "tmdbId": 364
+  },
+  {
+    "movieId": 1380,
+    "title": "Grease",
+    "genres": [
+      "Comedy",
+      "Musical",
+      "Romance"
+    ],
+    "year": 1978,
+    "imdbId": "0077631",
+    "tmdbId": 621
+  },
+  {
+    "movieId": 1381,
+    "title": "Grease 2",
+    "genres": [
+      "Comedy",
+      "Musical",
+      "Romance"
+    ],
+    "year": 1982,
+    "imdbId": "0084021",
+    "tmdbId": 9037
+  },
+  {
+    "movieId": 1382,
+    "title": "Marked for Death",
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "year": 1990,
+    "imdbId": "0100114",
+    "tmdbId": 10173
+  },
+  {
+    "movieId": 1392,
+    "title": "Citizen Ruth",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 1996,
+    "imdbId": "0115906",
+    "tmdbId": 13891
+  },
+  {
+    "movieId": 1393,
+    "title": "Jerry Maguire",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "year": 1996,
+    "imdbId": "0116695",
+    "tmdbId": 9390
+  },
+  {
+    "movieId": 1396,
+    "title": "Sneakers",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "year": 1992,
+    "imdbId": "0105435",
+    "tmdbId": 2322
+  },
+  {
+    "movieId": 1407,
+    "title": "Scream",
+    "genres": [
+      "Comedy",
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 1996,
+    "imdbId": "0117571",
+    "tmdbId": 4232
+  },
+  {
+    "movieId": 1408,
+    "title": "Last of the Mohicans, The",
+    "genres": [
+      "Action",
+      "Romance",
+      "War",
+      "Western"
+    ],
+    "year": 1992,
+    "imdbId": "0104691",
+    "tmdbId": 9361
+  },
+  {
+    "movieId": 1445,
+    "title": "McHale's Navy",
+    "genres": [
+      "Comedy",
+      "War"
+    ],
+    "year": 1997,
+    "imdbId": "0119640",
+    "tmdbId": 14908
+  },
+  {
+    "movieId": 1473,
+    "title": "Best Men",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime",
+      "Drama"
+    ],
+    "year": 1997,
+    "imdbId": "0118702",
+    "tmdbId": 19952
+  },
+  {
+    "movieId": 1500,
+    "title": "Grosse Pointe Blank",
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Romance"
+    ],
+    "year": 1997,
+    "imdbId": "0119229",
+    "tmdbId": 9434
+  },
+  {
+    "movieId": 1517,
+    "title": "Austin Powers: International Man of Mystery",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "year": 1997,
+    "imdbId": "0118655",
+    "tmdbId": 816
+  },
+  {
+    "movieId": 1527,
+    "title": "Fifth Element, The",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "year": 1997,
+    "imdbId": "0119116",
+    "tmdbId": 18
+  },
+  {
+    "movieId": 1552,
+    "title": "Con Air",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "year": 1997,
+    "imdbId": "0118880",
+    "tmdbId": 1701
+  },
+  {
+    "movieId": 1562,
+    "title": "Batman & Robin",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Thriller"
+    ],
+    "year": 1997,
+    "imdbId": "0118688",
+    "tmdbId": 415
+  },
+  {
+    "movieId": 1573,
+    "title": "Face/Off",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 1997,
+    "imdbId": "0119094",
+    "tmdbId": 754
+  },
+  {
+    "movieId": 1580,
+    "title": "Men in Black (a.k.a. MIB)",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "year": 1997,
+    "imdbId": "0119654",
+    "tmdbId": 607
+  },
+  {
+    "movieId": 1584,
+    "title": "Contact",
+    "genres": [
+      "Drama",
+      "Sci-Fi"
+    ],
+    "year": 1997,
+    "imdbId": "0118884",
+    "tmdbId": 686
+  },
+  {
+    "movieId": 1587,
+    "title": "Conan the Barbarian",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "year": 1982,
+    "imdbId": "0082198",
+    "tmdbId": 9387
+  },
+  {
+    "movieId": 1597,
+    "title": "Conspiracy Theory",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Romance",
+      "Thriller"
+    ],
+    "year": 1997,
+    "imdbId": "0118883",
+    "tmdbId": 8834
+  },
+  {
+    "movieId": 1604,
+    "title": "Money Talks",
+    "genres": [
+      "Action",
+      "Comedy"
+    ],
+    "year": 1997,
+    "imdbId": "0119695",
+    "tmdbId": 9416
+  },
+  {
+    "movieId": 1608,
+    "title": "Air Force One",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "year": 1997,
+    "imdbId": "0118571",
+    "tmdbId": 9772
+  },
+  {
+    "movieId": 1614,
+    "title": "In & Out",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1997,
+    "imdbId": "0119360",
+    "tmdbId": 10806
+  },
+  {
+    "movieId": 1617,
+    "title": "L.A. Confidential",
+    "genres": [
+      "Crime",
+      "Film-Noir",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 1997,
+    "imdbId": "0119488",
+    "tmdbId": 2118
+  },
+  {
+    "movieId": 1620,
+    "title": "Kiss the Girls",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 1997,
+    "imdbId": "0119468",
+    "tmdbId": 9437
+  },
+  {
+    "movieId": 1625,
+    "title": "Game, The",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 1997,
+    "imdbId": "0119174",
+    "tmdbId": 2649
+  },
+  {
+    "movieId": 1641,
+    "title": "Full Monty, The",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 1997,
+    "imdbId": "0119164",
+    "tmdbId": 9427
+  },
+  {
+    "movieId": 1644,
+    "title": "I Know What You Did Last Summer",
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 1997,
+    "imdbId": "0119345",
+    "tmdbId": 3597
+  },
+  {
+    "movieId": 1645,
+    "title": "The Devil's Advocate",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 1997,
+    "imdbId": "0118971",
+    "tmdbId": 1813
+  },
+  {
+    "movieId": 1676,
+    "title": "Starship Troopers",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "year": 1997,
+    "imdbId": "0120201",
+    "tmdbId": 563
+  },
+  {
+    "movieId": 1678,
+    "title": "Joy Luck Club, The",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "year": 1993,
+    "imdbId": "0107282",
+    "tmdbId": 19931
+  },
+  {
+    "movieId": 1681,
+    "title": "Mortal Kombat: Annihilation",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "year": 1997,
+    "imdbId": "0119707",
+    "tmdbId": 9823
+  },
+  {
+    "movieId": 1682,
+    "title": "Truman Show, The",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "year": 1998,
+    "imdbId": "0120382",
+    "tmdbId": 37165
+  },
+  {
+    "movieId": 1688,
+    "title": "Anastasia",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Drama",
+      "Musical"
+    ],
+    "year": 1997,
+    "imdbId": "0118617",
+    "tmdbId": 9444
+  },
+  {
+    "movieId": 1704,
+    "title": "Good Will Hunting",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "year": 1997,
+    "imdbId": "0119217",
+    "tmdbId": 489
+  },
+  {
+    "movieId": 1721,
+    "title": "Titanic",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "year": 1997,
+    "imdbId": "0120338",
+    "tmdbId": 597
+  },
+  {
+    "movieId": 1732,
+    "title": "Big Lebowski, The",
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "year": 1998,
+    "imdbId": "0118715",
+    "tmdbId": 115
+  },
+  {
+    "movieId": 1747,
+    "title": "Wag the Dog",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1997,
+    "imdbId": "0120885",
+    "tmdbId": 586
+  },
+  {
+    "movieId": 1753,
+    "title": "Half Baked",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1998,
+    "imdbId": "0120693",
+    "tmdbId": 9490
+  },
+  {
+    "movieId": 1777,
+    "title": "Wedding Singer, The",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 1998,
+    "imdbId": "0120888",
+    "tmdbId": 11003
+  },
+  {
+    "movieId": 1784,
+    "title": "As Good as It Gets",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 1997,
+    "imdbId": "0119822",
+    "tmdbId": 2898
+  },
+  {
+    "movieId": 1793,
+    "title": "Welcome to Woop-Woop",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1997,
+    "imdbId": "0120491",
+    "tmdbId": 6970
+  },
+  {
+    "movieId": 1801,
+    "title": "Man in the Iron Mask, The",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "year": 1998,
+    "imdbId": "0120744",
+    "tmdbId": 9313
+  },
+  {
+    "movieId": 1804,
+    "title": "Newton Boys, The",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "year": 1998,
+    "imdbId": "0120769",
+    "tmdbId": 42807
+  },
+  {
+    "movieId": 1805,
+    "title": "Wild Things",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 1998,
+    "imdbId": "0120890",
+    "tmdbId": 617
+  },
+  {
+    "movieId": 1816,
+    "title": "Two Girls and a Guy",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 1997,
+    "imdbId": "0124179",
+    "tmdbId": 32456
+  },
+  {
+    "movieId": 1845,
+    "title": "Zero Effect",
+    "genres": [
+      "Comedy",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 1998,
+    "imdbId": "0120906",
+    "tmdbId": 16148
+  },
+  {
+    "movieId": 1858,
+    "title": "Mr. Nice Guy (Yat goh ho yan)",
+    "genres": [
+      "Action",
+      "Comedy"
+    ],
+    "year": 1997,
+    "imdbId": "0117786",
+    "tmdbId": 10622
+  },
+  {
+    "movieId": 1876,
+    "title": "Deep Impact",
+    "genres": [
+      "Drama",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 1998,
+    "imdbId": "0120647",
+    "tmdbId": 8656
+  },
+  {
+    "movieId": 1883,
+    "title": "Bulworth",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 1998,
+    "imdbId": "0118798",
+    "tmdbId": 9452
+  },
+  {
+    "movieId": 1920,
+    "title": "Small Soldiers",
+    "genres": [
+      "Animation",
+      "Children",
+      "Fantasy",
+      "War"
+    ],
+    "year": 1998,
+    "imdbId": "0122718",
+    "tmdbId": 11551
+  },
+  {
+    "movieId": 1921,
+    "title": "Pi",
+    "genres": [
+      "Drama",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 1998,
+    "imdbId": "0138704",
+    "tmdbId": 473
+  },
+  {
+    "movieId": 1923,
+    "title": "There's Something About Mary",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 1998,
+    "imdbId": "0129387",
+    "tmdbId": 544
+  },
+  {
+    "movieId": 1927,
+    "title": "All Quiet on the Western Front",
+    "genres": [
+      "Action",
+      "Drama",
+      "War"
+    ],
+    "year": 1930,
+    "imdbId": "0020629",
+    "tmdbId": 143
+  },
+  {
+    "movieId": 1952,
+    "title": "Midnight Cowboy",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1969,
+    "imdbId": "0064665",
+    "tmdbId": 3116
+  },
+  {
+    "movieId": 1954,
+    "title": "Rocky",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1976,
+    "imdbId": "0075148",
+    "tmdbId": 1366
+  },
+  {
+    "movieId": 1960,
+    "title": "Last Emperor, The",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1987,
+    "imdbId": "0093389",
+    "tmdbId": 746
+  },
+  {
+    "movieId": 1961,
+    "title": "Rain Man",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1988,
+    "imdbId": "0095953",
+    "tmdbId": 380
+  },
+  {
+    "movieId": 1967,
+    "title": "Labyrinth",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Musical"
+    ],
+    "year": 1986,
+    "imdbId": "0091369",
+    "tmdbId": 13597
+  },
+  {
+    "movieId": 2000,
+    "title": "Lethal Weapon",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime",
+      "Drama"
+    ],
+    "year": 1987,
+    "imdbId": "0093409",
+    "tmdbId": 941
+  },
+  {
+    "movieId": 2001,
+    "title": "Lethal Weapon 2",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime",
+      "Drama"
+    ],
+    "year": 1989,
+    "imdbId": "0097733",
+    "tmdbId": 942
+  },
+  {
+    "movieId": 2005,
+    "title": "Goonies, The",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Children",
+      "Comedy",
+      "Fantasy"
+    ],
+    "year": 1985,
+    "imdbId": "0089218",
+    "tmdbId": 9340
+  },
+  {
+    "movieId": 2011,
+    "title": "Back to the Future Part II",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "year": 1989,
+    "imdbId": "0096874",
+    "tmdbId": 165
+  },
+  {
+    "movieId": 2012,
+    "title": "Back to the Future Part III",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Sci-Fi",
+      "Western"
+    ],
+    "year": 1990,
+    "imdbId": "0099088",
+    "tmdbId": 196
+  },
+  {
+    "movieId": 2018,
+    "title": "Bambi",
+    "genres": [
+      "Animation",
+      "Children",
+      "Drama"
+    ],
+    "year": 1942,
+    "imdbId": "0034492",
+    "tmdbId": 3170
+  },
+  {
+    "movieId": 2019,
+    "title": "Seven Samurai (Shichinin no samurai)",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "year": 1954,
+    "imdbId": "0047478",
+    "tmdbId": 346
+  },
+  {
+    "movieId": 2028,
+    "title": "Saving Private Ryan",
+    "genres": [
+      "Action",
+      "Drama",
+      "War"
+    ],
+    "year": 1998,
+    "imdbId": "0120815",
+    "tmdbId": 857
+  },
+  {
+    "movieId": 2033,
+    "title": "Black Cauldron, The",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Fantasy"
+    ],
+    "year": 1985,
+    "imdbId": "0088814",
+    "tmdbId": 10957
+  },
+  {
+    "movieId": 2036,
+    "title": "Blank Check",
+    "genres": [
+      "Children",
+      "Comedy"
+    ],
+    "year": 1994,
+    "imdbId": "0109287",
+    "tmdbId": 13962
+  },
+  {
+    "movieId": 2046,
+    "title": "Flight of the Navigator",
+    "genres": [
+      "Adventure",
+      "Children",
+      "Sci-Fi"
+    ],
+    "year": 1986,
+    "imdbId": "0091059",
+    "tmdbId": 10122
+  },
+  {
+    "movieId": 2048,
+    "title": "Great Mouse Detective, The",
+    "genres": [
+      "Action",
+      "Animation",
+      "Children",
+      "Crime"
+    ],
+    "year": 1986,
+    "imdbId": "0091149",
+    "tmdbId": 9994
+  },
+  {
+    "movieId": 2052,
+    "title": "Hocus Pocus",
+    "genres": [
+      "Children",
+      "Comedy",
+      "Fantasy",
+      "Horror"
+    ],
+    "year": 1993,
+    "imdbId": "0107120",
+    "tmdbId": 10439
+  },
+  {
+    "movieId": 2054,
+    "title": "Honey, I Shrunk the Kids",
+    "genres": [
+      "Adventure",
+      "Children",
+      "Comedy",
+      "Fantasy",
+      "Sci-Fi"
+    ],
+    "year": 1989,
+    "imdbId": "0097523",
+    "tmdbId": 9354
+  },
+  {
+    "movieId": 2058,
+    "title": "Negotiator, The",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 1998,
+    "imdbId": "0120768",
+    "tmdbId": 9631
+  },
+  {
+    "movieId": 2065,
+    "title": "Purple Rose of Cairo, The",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "year": 1985,
+    "imdbId": "0089853",
+    "tmdbId": 10849
+  },
+  {
+    "movieId": 2078,
+    "title": "Jungle Book, The",
+    "genres": [
+      "Animation",
+      "Children",
+      "Comedy",
+      "Musical"
+    ],
+    "year": 1967,
+    "imdbId": "0061852",
+    "tmdbId": 9325
+  },
+  {
+    "movieId": 2080,
+    "title": "Lady and the Tramp",
+    "genres": [
+      "Animation",
+      "Children",
+      "Comedy",
+      "Romance"
+    ],
+    "year": 1955,
+    "imdbId": "0048280",
+    "tmdbId": 10340
+  },
+  {
+    "movieId": 2082,
+    "title": "Mighty Ducks, The",
+    "genres": [
+      "Children",
+      "Comedy"
+    ],
+    "year": 1992,
+    "imdbId": "0104868",
+    "tmdbId": 10414
+  },
+  {
+    "movieId": 2085,
+    "title": "101 Dalmatians (One Hundred and One Dalmatians)",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children"
+    ],
+    "year": 1961,
+    "imdbId": "0055254",
+    "tmdbId": 12230
+  },
+  {
+    "movieId": 2090,
+    "title": "Rescuers, The",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Crime",
+      "Drama"
+    ],
+    "year": 1977,
+    "imdbId": "0076618",
+    "tmdbId": 11319
+  },
+  {
+    "movieId": 2093,
+    "title": "Return to Oz",
+    "genres": [
+      "Adventure",
+      "Children",
+      "Fantasy"
+    ],
+    "year": 1985,
+    "imdbId": "0089908",
+    "tmdbId": 13155
+  },
+  {
+    "movieId": 2094,
+    "title": "Rocketeer, The",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "year": 1991,
+    "imdbId": "0102803",
+    "tmdbId": 10249
+  },
+  {
+    "movieId": 2096,
+    "title": "Sleeping Beauty",
+    "genres": [
+      "Animation",
+      "Children",
+      "Musical"
+    ],
+    "year": 1959,
+    "imdbId": "0053285",
+    "tmdbId": 10882
+  },
+  {
+    "movieId": 2099,
+    "title": "Song of the South",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Musical"
+    ],
+    "year": 1946,
+    "imdbId": "0038969",
+    "tmdbId": 13850
+  },
+  {
+    "movieId": 2100,
+    "title": "Splash",
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Romance"
+    ],
+    "year": 1984,
+    "imdbId": "0088161",
+    "tmdbId": 2619
+  },
+  {
+    "movieId": 2105,
+    "title": "Tron",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "year": 1982,
+    "imdbId": "0084827",
+    "tmdbId": 97
+  },
+  {
+    "movieId": 2108,
+    "title": "L.A. Story",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 1991,
+    "imdbId": "0102250",
+    "tmdbId": 2107
+  },
+  {
+    "movieId": 2115,
+    "title": "Indiana Jones and the Temple of Doom",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "year": 1984,
+    "imdbId": "0087469",
+    "tmdbId": 87
+  },
+  {
+    "movieId": 2116,
+    "title": "Lord of the Rings, The",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Fantasy"
+    ],
+    "year": 1978,
+    "imdbId": "0077869",
+    "tmdbId": 123
+  },
+  {
+    "movieId": 2137,
+    "title": "Charlotte's Web",
+    "genres": [
+      "Animation",
+      "Children"
+    ],
+    "year": 1973,
+    "imdbId": "0070016",
+    "tmdbId": 15171
+  },
+  {
+    "movieId": 2139,
+    "title": "Secret of NIMH, The",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Drama"
+    ],
+    "year": 1982,
+    "imdbId": "0084649",
+    "tmdbId": 11704
+  },
+  {
+    "movieId": 2141,
+    "title": "American Tail, An",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Comedy"
+    ],
+    "year": 1986,
+    "imdbId": "0090633",
+    "tmdbId": 4978
+  },
+  {
+    "movieId": 2143,
+    "title": "Legend",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Romance"
+    ],
+    "year": 1985,
+    "imdbId": "0089469",
+    "tmdbId": 11976
+  },
+  {
+    "movieId": 2160,
+    "title": "Rosemary's Baby",
+    "genres": [
+      "Drama",
+      "Horror",
+      "Thriller"
+    ],
+    "year": 1968,
+    "imdbId": "0063522",
+    "tmdbId": 805
+  },
+  {
+    "movieId": 2161,
+    "title": "NeverEnding Story, The",
+    "genres": [
+      "Adventure",
+      "Children",
+      "Fantasy"
+    ],
+    "year": 1984,
+    "imdbId": "0088323",
+    "tmdbId": 34584
+  },
+  {
+    "movieId": 2163,
+    "title": "Attack of the Killer Tomatoes!",
+    "genres": [
+      "Comedy",
+      "Horror"
+    ],
+    "year": 1978,
+    "imdbId": "0080391",
+    "tmdbId": 2182
+  },
+  {
+    "movieId": 2171,
+    "title": "Next Stop Wonderland",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 1998,
+    "imdbId": "0119778",
+    "tmdbId": 41469
+  },
+  {
+    "movieId": 2174,
+    "title": "Beetlejuice",
+    "genres": [
+      "Comedy",
+      "Fantasy"
+    ],
+    "year": 1988,
+    "imdbId": "0094721",
+    "tmdbId": 4011
+  },
+  {
+    "movieId": 2193,
+    "title": "Willow",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "year": 1988,
+    "imdbId": "0096446",
+    "tmdbId": 847
+  },
+  {
+    "movieId": 2202,
+    "title": "Lifeboat",
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "year": 1944,
+    "imdbId": "0037017",
+    "tmdbId": 13321
+  },
+  {
+    "movieId": 2243,
+    "title": "Broadcast News",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 1987,
+    "imdbId": "0092699",
+    "tmdbId": 12626
+  },
+  {
+    "movieId": 2253,
+    "title": "Toys",
+    "genres": [
+      "Comedy",
+      "Fantasy"
+    ],
+    "year": 1992,
+    "imdbId": "0105629",
+    "tmdbId": 11597
+  },
+  {
+    "movieId": 2268,
+    "title": "Few Good Men, A",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 1992,
+    "imdbId": "0104257",
+    "tmdbId": 881
+  },
+  {
+    "movieId": 2273,
+    "title": "Rush Hour",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime",
+      "Thriller"
+    ],
+    "year": 1998,
+    "imdbId": "0120812",
+    "tmdbId": 2109
+  },
+  {
+    "movieId": 2278,
+    "title": "Ronin",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "year": 1998,
+    "imdbId": "0122690",
+    "tmdbId": 8195
+  },
+  {
+    "movieId": 2288,
+    "title": "Thing, The",
+    "genres": [
+      "Action",
+      "Horror",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 1982,
+    "imdbId": "0084787",
+    "tmdbId": 1091
+  },
+  {
+    "movieId": 2291,
+    "title": "Edward Scissorhands",
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "year": 1990,
+    "imdbId": "0099487",
+    "tmdbId": 162
+  },
+  {
+    "movieId": 2300,
+    "title": "Producers, The",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1968,
+    "imdbId": "0063462",
+    "tmdbId": 30197
+  },
+  {
+    "movieId": 2321,
+    "title": "Pleasantville",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Fantasy"
+    ],
+    "year": 1998,
+    "imdbId": "0120789",
+    "tmdbId": 2657
+  },
+  {
+    "movieId": 2324,
+    "title": "Life Is Beautiful (La Vita è bella)",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance",
+      "War"
+    ],
+    "year": 1997,
+    "imdbId": "0118799",
+    "tmdbId": 637
+  },
+  {
+    "movieId": 2329,
+    "title": "American History X",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "year": 1998,
+    "imdbId": "0120586",
+    "tmdbId": 73
+  },
+  {
+    "movieId": 2338,
+    "title": "I Still Know What You Did Last Summer",
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 1998,
+    "imdbId": "0130018",
+    "tmdbId": 3600
+  },
+  {
+    "movieId": 2353,
+    "title": "Enemy of the State",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "year": 1998,
+    "imdbId": "0120660",
+    "tmdbId": 9798
+  },
+  {
+    "movieId": 2366,
+    "title": "King Kong",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Horror"
+    ],
+    "year": 1933,
+    "imdbId": "0024216",
+    "tmdbId": 244
+  },
+  {
+    "movieId": 2380,
+    "title": "Police Academy 3: Back in Training",
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "year": 1986,
+    "imdbId": "0091777",
+    "tmdbId": 12118
+  },
+  {
+    "movieId": 2387,
+    "title": "Very Bad Things",
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "year": 1998,
+    "imdbId": "0124198",
+    "tmdbId": 10029
+  },
+  {
+    "movieId": 2389,
+    "title": "Psycho",
+    "genres": [
+      "Crime",
+      "Horror",
+      "Thriller"
+    ],
+    "year": 1998,
+    "imdbId": "0155975",
+    "tmdbId": 11252
+  },
+  {
+    "movieId": 2391,
+    "title": "Simple Plan, A",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 1998,
+    "imdbId": "0120324",
+    "tmdbId": 10223
+  },
+  {
+    "movieId": 2395,
+    "title": "Rushmore",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 1998,
+    "imdbId": "0128445",
+    "tmdbId": 11545
+  },
+  {
+    "movieId": 2406,
+    "title": "Romancing the Stone",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Romance"
+    ],
+    "year": 1984,
+    "imdbId": "0088011",
+    "tmdbId": 9326
+  },
+  {
+    "movieId": 2407,
+    "title": "Cocoon",
+    "genres": [
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "year": 1985,
+    "imdbId": "0088933",
+    "tmdbId": 10328
+  },
+  {
+    "movieId": 2414,
+    "title": "Young Sherlock Holmes",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Children",
+      "Fantasy",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 1985,
+    "imdbId": "0090357",
+    "tmdbId": 11904
+  },
+  {
+    "movieId": 2418,
+    "title": "Nothing in Common",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1986,
+    "imdbId": "0091653",
+    "tmdbId": 29968
+  },
+  {
+    "movieId": 2423,
+    "title": "Christmas Vacation (National Lampoon's Christmas Vacation)",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1989,
+    "imdbId": "0097958",
+    "tmdbId": 5825
+  },
+  {
+    "movieId": 2427,
+    "title": "Thin Red Line, The",
+    "genres": [
+      "Action",
+      "Drama",
+      "War"
+    ],
+    "year": 1998,
+    "imdbId": "0120863",
+    "tmdbId": 8741
+  },
+  {
+    "movieId": 2431,
+    "title": "Patch Adams",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 1998,
+    "imdbId": "0129290",
+    "tmdbId": 10312
+  },
+  {
+    "movieId": 2450,
+    "title": "Howard the Duck",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "year": 1986,
+    "imdbId": "0091225",
+    "tmdbId": 10658
+  },
+  {
+    "movieId": 2454,
+    "title": "Fly, The",
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Sci-Fi"
+    ],
+    "year": 1958,
+    "imdbId": "0051622",
+    "tmdbId": 11815
+  },
+  {
+    "movieId": 2459,
+    "title": "Texas Chainsaw Massacre, The",
+    "genres": [
+      "Horror"
+    ],
+    "year": 1974,
+    "imdbId": "0072271",
+    "tmdbId": 30497
+  },
+  {
+    "movieId": 2463,
+    "title": "Ruthless People",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1986,
+    "imdbId": "0091877",
+    "tmdbId": 12151
+  },
+  {
+    "movieId": 2467,
+    "title": "Name of the Rose, The (Name der Rose, Der)",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 1986,
+    "imdbId": "0091605",
+    "tmdbId": 192
+  },
+  {
+    "movieId": 2470,
+    "title": "Crocodile Dundee",
+    "genres": [
+      "Adventure",
+      "Comedy"
+    ],
+    "year": 1986,
+    "imdbId": "0090555",
+    "tmdbId": 9671
+  },
+  {
+    "movieId": 2476,
+    "title": "Heartbreak Ridge",
+    "genres": [
+      "Action",
+      "War"
+    ],
+    "year": 1986,
+    "imdbId": "0091187",
+    "tmdbId": 10015
+  },
+  {
+    "movieId": 2478,
+    "title": "¡Three Amigos!",
+    "genres": [
+      "Comedy",
+      "Western"
+    ],
+    "year": 1986,
+    "imdbId": "0092086",
+    "tmdbId": 8388
+  },
+  {
+    "movieId": 2492,
+    "title": "20 Dates",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 1998,
+    "imdbId": "0138987",
+    "tmdbId": 111794
+  },
+  {
+    "movieId": 2501,
+    "title": "October Sky",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1999,
+    "imdbId": "0132477",
+    "tmdbId": 13466
+  },
+  {
+    "movieId": 2502,
+    "title": "Office Space",
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "year": 1999,
+    "imdbId": "0151804",
+    "tmdbId": 1542
+  },
+  {
+    "movieId": 2528,
+    "title": "Logan's Run",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "year": 1976,
+    "imdbId": "0074812",
+    "tmdbId": 10803
+  },
+  {
+    "movieId": 2529,
+    "title": "Planet of the Apes",
+    "genres": [
+      "Action",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "year": 1968,
+    "imdbId": "0063442",
+    "tmdbId": 871
+  },
+  {
+    "movieId": 2540,
+    "title": "Corruptor, The",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 1999,
+    "imdbId": "0142192",
+    "tmdbId": 9455
+  },
+  {
+    "movieId": 2542,
+    "title": "Lock, Stock & Two Smoking Barrels",
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Thriller"
+    ],
+    "year": 1998,
+    "imdbId": "0120735",
+    "tmdbId": 100
+  },
+  {
+    "movieId": 2571,
+    "title": "Matrix, The",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 1999,
+    "imdbId": "0133093",
+    "tmdbId": 603
+  },
+  {
+    "movieId": 2574,
+    "title": "Out-of-Towners, The",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1999,
+    "imdbId": "0129280",
+    "tmdbId": 8970
+  },
+  {
+    "movieId": 2580,
+    "title": "Go",
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "year": 1999,
+    "imdbId": "0139239",
+    "tmdbId": 9430
+  },
+  {
+    "movieId": 2596,
+    "title": "SLC Punk!",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 1998,
+    "imdbId": "0133189",
+    "tmdbId": 6396
+  },
+  {
+    "movieId": 2600,
+    "title": "eXistenZ",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 1999,
+    "imdbId": "0120907",
+    "tmdbId": 1946
+  },
+  {
+    "movieId": 2605,
+    "title": "Entrapment",
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "year": 1999,
+    "imdbId": "0137494",
+    "tmdbId": 1844
+  },
+  {
+    "movieId": 2616,
+    "title": "Dick Tracy",
+    "genres": [
+      "Action",
+      "Crime"
+    ],
+    "year": 1990,
+    "imdbId": "0099422",
+    "tmdbId": 8592
+  },
+  {
+    "movieId": 2617,
+    "title": "Mummy, The",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy",
+      "Horror",
+      "Thriller"
+    ],
+    "year": 1999,
+    "imdbId": "0120616",
+    "tmdbId": 564
+  },
+  {
+    "movieId": 2628,
+    "title": "Star Wars: Episode I - The Phantom Menace",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "year": 1999,
+    "imdbId": "0120915",
+    "tmdbId": 1893
+  },
+  {
+    "movieId": 2640,
+    "title": "Superman",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "year": 1978,
+    "imdbId": "0078346",
+    "tmdbId": 1924
+  },
+  {
+    "movieId": 2641,
+    "title": "Superman II",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "year": 1980,
+    "imdbId": "0081573",
+    "tmdbId": 8536
+  },
+  {
+    "movieId": 2644,
+    "title": "Dracula",
+    "genres": [
+      "Horror"
+    ],
+    "year": 1931,
+    "imdbId": "0021814",
+    "tmdbId": 138
+  },
+  {
+    "movieId": 2648,
+    "title": "Frankenstein",
+    "genres": [
+      "Drama",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "year": 1931,
+    "imdbId": "0021884",
+    "tmdbId": 3035
+  },
+  {
+    "movieId": 2654,
+    "title": "Wolf Man, The",
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Horror"
+    ],
+    "year": 1941,
+    "imdbId": "0034398",
+    "tmdbId": 13666
+  },
+  {
+    "movieId": 2657,
+    "title": "Rocky Horror Picture Show, The",
+    "genres": [
+      "Comedy",
+      "Horror",
+      "Musical",
+      "Sci-Fi"
+    ],
+    "year": 1975,
+    "imdbId": "0073629",
+    "tmdbId": 36685
+  },
+  {
+    "movieId": 2683,
+    "title": "Austin Powers: The Spy Who Shagged Me",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "year": 1999,
+    "imdbId": "0145660",
+    "tmdbId": 817
+  },
+  {
+    "movieId": 2692,
+    "title": "Run Lola Run (Lola rennt)",
+    "genres": [
+      "Action",
+      "Crime"
+    ],
+    "year": 1998,
+    "imdbId": "0130827",
+    "tmdbId": 104
+  },
+  {
+    "movieId": 2694,
+    "title": "Big Daddy",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1999,
+    "imdbId": "0142342",
+    "tmdbId": 9032
+  },
+  {
+    "movieId": 2700,
+    "title": "South Park: Bigger, Longer and Uncut",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Musical"
+    ],
+    "year": 1999,
+    "imdbId": "0158983",
+    "tmdbId": 9473
+  },
+  {
+    "movieId": 2706,
+    "title": "American Pie",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 1999,
+    "imdbId": "0163651",
+    "tmdbId": 2105
+  },
+  {
+    "movieId": 2716,
+    "title": "Ghostbusters (a.k.a. Ghost Busters)",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "year": 1984,
+    "imdbId": "0087332",
+    "tmdbId": 620
+  },
+  {
+    "movieId": 2717,
+    "title": "Ghostbusters II",
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Sci-Fi"
+    ],
+    "year": 1989,
+    "imdbId": "0097428",
+    "tmdbId": 2978
+  },
+  {
+    "movieId": 2724,
+    "title": "Runaway Bride",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 1999,
+    "imdbId": "0163187",
+    "tmdbId": 4806
+  },
+  {
+    "movieId": 2734,
+    "title": "Mosquito Coast, The",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 1986,
+    "imdbId": "0091557",
+    "tmdbId": 11120
+  },
+  {
+    "movieId": 2761,
+    "title": "Iron Giant, The",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "year": 1999,
+    "imdbId": "0129167",
+    "tmdbId": 10386
+  },
+  {
+    "movieId": 2762,
+    "title": "Sixth Sense, The",
+    "genres": [
+      "Drama",
+      "Horror",
+      "Mystery"
+    ],
+    "year": 1999,
+    "imdbId": "0167404",
+    "tmdbId": 745
+  },
+  {
+    "movieId": 2779,
+    "title": "Heaven Can Wait",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1978,
+    "imdbId": "0077663",
+    "tmdbId": 12185
+  },
+  {
+    "movieId": 2789,
+    "title": "Damien: Omen II",
+    "genres": [
+      "Horror"
+    ],
+    "year": 1978,
+    "imdbId": "0077394",
+    "tmdbId": 10766
+  },
+  {
+    "movieId": 2797,
+    "title": "Big",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "year": 1988,
+    "imdbId": "0094737",
+    "tmdbId": 2280
+  },
+  {
+    "movieId": 2804,
+    "title": "Christmas Story, A",
+    "genres": [
+      "Children",
+      "Comedy"
+    ],
+    "year": 1983,
+    "imdbId": "0085334",
+    "tmdbId": 850
+  },
+  {
+    "movieId": 2808,
+    "title": "Universal Soldier",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "year": 1992,
+    "imdbId": "0105698",
+    "tmdbId": 9349
+  },
+  {
+    "movieId": 2819,
+    "title": "Three Days of the Condor (3 Days of the Condor)",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Romance",
+      "Thriller"
+    ],
+    "year": 1975,
+    "imdbId": "0073802",
+    "tmdbId": 11963
+  },
+  {
+    "movieId": 2826,
+    "title": "13th Warrior, The",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "year": 1999,
+    "imdbId": "0120657",
+    "tmdbId": 1911
+  },
+  {
+    "movieId": 2857,
+    "title": "Yellow Submarine",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Comedy",
+      "Fantasy",
+      "Musical"
+    ],
+    "year": 1968,
+    "imdbId": "0063823",
+    "tmdbId": 12105
+  },
+  {
+    "movieId": 2858,
+    "title": "American Beauty",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "year": 1999,
+    "imdbId": "0169547",
+    "tmdbId": 14
+  },
+  {
+    "movieId": 2872,
+    "title": "Excalibur",
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "year": 1981,
+    "imdbId": "0082348",
+    "tmdbId": 11527
+  },
+  {
+    "movieId": 2899,
+    "title": "Gulliver's Travels",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children"
+    ],
+    "year": 1939,
+    "imdbId": "0031397",
+    "tmdbId": 42518
+  },
+  {
+    "movieId": 2916,
+    "title": "Total Recall",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 1990,
+    "imdbId": "0100802",
+    "tmdbId": 861
+  },
+  {
+    "movieId": 2944,
+    "title": "Dirty Dozen, The",
+    "genres": [
+      "Action",
+      "Drama",
+      "War"
+    ],
+    "year": 1967,
+    "imdbId": "0061578",
+    "tmdbId": 1654
+  },
+  {
+    "movieId": 2947,
+    "title": "Goldfinger",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "year": 1964,
+    "imdbId": "0058150",
+    "tmdbId": 658
+  },
+  {
+    "movieId": 2948,
+    "title": "From Russia with Love",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "year": 1963,
+    "imdbId": "0057076",
+    "tmdbId": 657
+  },
+  {
+    "movieId": 2949,
+    "title": "Dr. No",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "year": 1962,
+    "imdbId": "0055928",
+    "tmdbId": 646
+  },
+  {
+    "movieId": 2953,
+    "title": "Home Alone 2: Lost in New York",
+    "genres": [
+      "Children",
+      "Comedy"
+    ],
+    "year": 1992,
+    "imdbId": "0104431",
+    "tmdbId": 772
+  },
+  {
+    "movieId": 2959,
+    "title": "Fight Club",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 1999,
+    "imdbId": "0137523",
+    "tmdbId": 550
+  },
+  {
+    "movieId": 2985,
+    "title": "RoboCop",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 1987,
+    "imdbId": "0093870",
+    "tmdbId": 5548
+  },
+  {
+    "movieId": 2987,
+    "title": "Who Framed Roger Rabbit?",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Comedy",
+      "Crime",
+      "Fantasy",
+      "Mystery"
+    ],
+    "year": 1988,
+    "imdbId": "0096438",
+    "tmdbId": 856
+  },
+  {
+    "movieId": 2991,
+    "title": "Live and Let Die",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "year": 1973,
+    "imdbId": "0070328",
+    "tmdbId": 253
+  },
+  {
+    "movieId": 2993,
+    "title": "Thunderball",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "year": 1965,
+    "imdbId": "0059800",
+    "tmdbId": 660
+  },
+  {
+    "movieId": 2995,
+    "title": "House on Haunted Hill",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "year": 1999,
+    "imdbId": "0185371",
+    "tmdbId": 11377
+  },
+  {
+    "movieId": 2997,
+    "title": "Being John Malkovich",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Fantasy"
+    ],
+    "year": 1999,
+    "imdbId": "0120601",
+    "tmdbId": 492
+  },
+  {
+    "movieId": 3004,
+    "title": "Bachelor, The",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 1999,
+    "imdbId": "0120596",
+    "tmdbId": 2020
+  },
+  {
+    "movieId": 3033,
+    "title": "Spaceballs",
+    "genres": [
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "year": 1987,
+    "imdbId": "0094012",
+    "tmdbId": 957
+  },
+  {
+    "movieId": 3034,
+    "title": "Robin Hood",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Comedy",
+      "Musical"
+    ],
+    "year": 1973,
+    "imdbId": "0070608",
+    "tmdbId": 11886
+  },
+  {
+    "movieId": 3038,
+    "title": "Face in the Crowd, A",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1957,
+    "imdbId": "0050371",
+    "tmdbId": 21849
+  },
+  {
+    "movieId": 3052,
+    "title": "Dogma",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "year": 1999,
+    "imdbId": "0120655",
+    "tmdbId": 1832
+  },
+  {
+    "movieId": 3053,
+    "title": "Messenger: The Story of Joan of Arc, The",
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "year": 1999,
+    "imdbId": "0151137",
+    "tmdbId": 10047
+  },
+  {
+    "movieId": 3062,
+    "title": "Longest Day, The",
+    "genres": [
+      "Action",
+      "Drama",
+      "War"
+    ],
+    "year": 1962,
+    "imdbId": "0056197",
+    "tmdbId": 9289
+  },
+  {
+    "movieId": 3082,
+    "title": "World Is Not Enough, The",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "year": 1999,
+    "imdbId": "0143145",
+    "tmdbId": 36643
+  },
+  {
+    "movieId": 3098,
+    "title": "Natural, The",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1984,
+    "imdbId": "0087781",
+    "tmdbId": 11393
+  },
+  {
+    "movieId": 3101,
+    "title": "Fatal Attraction",
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "year": 1987,
+    "imdbId": "0093010",
+    "tmdbId": 10998
+  },
+  {
+    "movieId": 3147,
+    "title": "Green Mile, The",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "year": 1999,
+    "imdbId": "0120689",
+    "tmdbId": 497
+  },
+  {
+    "movieId": 3160,
+    "title": "Magnolia",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1999,
+    "imdbId": "0175880",
+    "tmdbId": 334
+  },
+  {
+    "movieId": 3168,
+    "title": "Easy Rider",
+    "genres": [
+      "Adventure",
+      "Drama"
+    ],
+    "year": 1969,
+    "imdbId": "0064276",
+    "tmdbId": 624
+  },
+  {
+    "movieId": 3174,
+    "title": "Man on the Moon",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 1999,
+    "imdbId": "0125664",
+    "tmdbId": 1850
+  },
+  {
+    "movieId": 3175,
+    "title": "Galaxy Quest",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "year": 1999,
+    "imdbId": "0177789",
+    "tmdbId": 926
+  },
+  {
+    "movieId": 3176,
+    "title": "Talented Mr. Ripley, The",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 1999,
+    "imdbId": "0134119",
+    "tmdbId": 1213
+  },
+  {
+    "movieId": 3210,
+    "title": "Fast Times at Ridgemont High",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 1982,
+    "imdbId": "0083929",
+    "tmdbId": 13342
+  },
+  {
+    "movieId": 3244,
+    "title": "Goodbye Girl, The",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 1977,
+    "imdbId": "0076095",
+    "tmdbId": 14741
+  },
+  {
+    "movieId": 3246,
+    "title": "Malcolm X",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1992,
+    "imdbId": "0104797",
+    "tmdbId": 1883
+  },
+  {
+    "movieId": 3247,
+    "title": "Sister Act",
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "year": 1992,
+    "imdbId": "0105417",
+    "tmdbId": 2005
+  },
+  {
+    "movieId": 3252,
+    "title": "Scent of a Woman",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1992,
+    "imdbId": "0105323",
+    "tmdbId": 9475
+  },
+  {
+    "movieId": 3253,
+    "title": "Wayne's World",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1992,
+    "imdbId": "0105793",
+    "tmdbId": 8872
+  },
+  {
+    "movieId": 3255,
+    "title": "League of Their Own, A",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 1992,
+    "imdbId": "0104694",
+    "tmdbId": 11287
+  },
+  {
+    "movieId": 3257,
+    "title": "Bodyguard, The",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Thriller"
+    ],
+    "year": 1992,
+    "imdbId": "0103855",
+    "tmdbId": 619
+  },
+  {
+    "movieId": 3261,
+    "title": "Singles",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 1992,
+    "imdbId": "0105415",
+    "tmdbId": 11068
+  },
+  {
+    "movieId": 3265,
+    "title": "Hard-Boiled (Lat sau san taam)",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 1992,
+    "imdbId": "0104684",
+    "tmdbId": 11782
+  },
+  {
+    "movieId": 3271,
+    "title": "Of Mice and Men",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1992,
+    "imdbId": "0105046",
+    "tmdbId": 9609
+  },
+  {
+    "movieId": 3273,
+    "title": "Scream 3",
+    "genres": [
+      "Comedy",
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 2000,
+    "imdbId": "0134084",
+    "tmdbId": 4234
+  },
+  {
+    "movieId": 3274,
+    "title": "Single White Female",
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "year": 1992,
+    "imdbId": "0105414",
+    "tmdbId": 9605
+  },
+  {
+    "movieId": 3275,
+    "title": "Boondock Saints, The",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 2000,
+    "imdbId": "0144117",
+    "tmdbId": 8374
+  },
+  {
+    "movieId": 3285,
+    "title": "Beach, The",
+    "genres": [
+      "Adventure",
+      "Drama"
+    ],
+    "year": 2000,
+    "imdbId": "0163978",
+    "tmdbId": 1907
+  },
+  {
+    "movieId": 3301,
+    "title": "Whole Nine Yards, The",
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "year": 2000,
+    "imdbId": "0190138",
+    "tmdbId": 2069
+  },
+  {
+    "movieId": 3317,
+    "title": "Wonder Boys",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 2000,
+    "imdbId": "0185014",
+    "tmdbId": 11004
+  },
+  {
+    "movieId": 3355,
+    "title": "Ninth Gate, The",
+    "genres": [
+      "Fantasy",
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 1999,
+    "imdbId": "0142688",
+    "tmdbId": 622
+  },
+  {
+    "movieId": 3360,
+    "title": "Hoosiers (a.k.a. Best Shot)",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "year": 1986,
+    "imdbId": "0091217",
+    "tmdbId": 5693
+  },
+  {
+    "movieId": 3363,
+    "title": "American Graffiti",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 1973,
+    "imdbId": "0069704",
+    "tmdbId": 838
+  },
+  {
+    "movieId": 3386,
+    "title": "JFK",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 1991,
+    "imdbId": "0102138",
+    "tmdbId": 820
+  },
+  {
+    "movieId": 3418,
+    "title": "Thelma & Louise",
+    "genres": [
+      "Adventure",
+      "Crime",
+      "Drama"
+    ],
+    "year": 1991,
+    "imdbId": "0103074",
+    "tmdbId": 1541
+  },
+  {
+    "movieId": 3421,
+    "title": "Animal House",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1978,
+    "imdbId": "0077975",
+    "tmdbId": 8469
+  },
+  {
+    "movieId": 3429,
+    "title": "Creature Comforts",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "year": 1989,
+    "imdbId": "0099317",
+    "tmdbId": 54825
+  },
+  {
+    "movieId": 3439,
+    "title": "Teenage Mutant Ninja Turtles II: The Secret of the Ooze",
+    "genres": [
+      "Action",
+      "Children",
+      "Fantasy"
+    ],
+    "year": 1991,
+    "imdbId": "0103060",
+    "tmdbId": 1497
+  },
+  {
+    "movieId": 3440,
+    "title": "Teenage Mutant Ninja Turtles III",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Children",
+      "Comedy",
+      "Fantasy"
+    ],
+    "year": 1993,
+    "imdbId": "0108308",
+    "tmdbId": 1499
+  },
+  {
+    "movieId": 3441,
+    "title": "Red Dawn",
+    "genres": [
+      "Action",
+      "Drama",
+      "War"
+    ],
+    "year": 1984,
+    "imdbId": "0087985",
+    "tmdbId": 1880
+  },
+  {
+    "movieId": 3448,
+    "title": "Good Morning, Vietnam",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "War"
+    ],
+    "year": 1987,
+    "imdbId": "0093105",
+    "tmdbId": 801
+  },
+  {
+    "movieId": 3450,
+    "title": "Grumpy Old Men",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1993,
+    "imdbId": "0107050",
+    "tmdbId": 11520
+  },
+  {
+    "movieId": 3462,
+    "title": "Modern Times",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 1936,
+    "imdbId": "0027977",
+    "tmdbId": 3082
+  },
+  {
+    "movieId": 3477,
+    "title": "Empire Records",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 1995,
+    "imdbId": "0112950",
+    "tmdbId": 13531
+  },
+  {
+    "movieId": 3479,
+    "title": "Ladyhawke",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Romance"
+    ],
+    "year": 1985,
+    "imdbId": "0089457",
+    "tmdbId": 526
+  },
+  {
+    "movieId": 3481,
+    "title": "High Fidelity",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 2000,
+    "imdbId": "0146882",
+    "tmdbId": 243
+  },
+  {
+    "movieId": 3489,
+    "title": "Hook",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "year": 1991,
+    "imdbId": "0102057",
+    "tmdbId": 879
+  },
+  {
+    "movieId": 3497,
+    "title": "Max Dugan Returns",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1983,
+    "imdbId": "0085919",
+    "tmdbId": 1793
+  },
+  {
+    "movieId": 3499,
+    "title": "Misery",
+    "genres": [
+      "Drama",
+      "Horror",
+      "Thriller"
+    ],
+    "year": 1990,
+    "imdbId": "0100157",
+    "tmdbId": 1700
+  },
+  {
+    "movieId": 3527,
+    "title": "Predator",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 1987,
+    "imdbId": "0093773",
+    "tmdbId": 106
+  },
+  {
+    "movieId": 3552,
+    "title": "Caddyshack",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1980,
+    "imdbId": "0080487",
+    "tmdbId": 11977
+  },
+  {
+    "movieId": 3559,
+    "title": "Limelight",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 1952,
+    "imdbId": "0044837",
+    "tmdbId": 28971
+  },
+  {
+    "movieId": 3564,
+    "title": "Flintstones in Viva Rock Vegas, The",
+    "genres": [
+      "Children",
+      "Comedy"
+    ],
+    "year": 2000,
+    "imdbId": "0158622",
+    "tmdbId": 889
+  },
+  {
+    "movieId": 3571,
+    "title": "Time Code",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 2000,
+    "imdbId": "0220100",
+    "tmdbId": 36234
+  },
+  {
+    "movieId": 3573,
+    "title": "Carnosaur 2",
+    "genres": [
+      "Horror",
+      "Sci-Fi"
+    ],
+    "year": 1995,
+    "imdbId": "0112634",
+    "tmdbId": 65460
+  },
+  {
+    "movieId": 3578,
+    "title": "Gladiator",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "year": 2000,
+    "imdbId": "0172495",
+    "tmdbId": 98
+  },
+  {
+    "movieId": 3617,
+    "title": "Road Trip",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 2000,
+    "imdbId": "0215129",
+    "tmdbId": 9285
+  },
+  {
+    "movieId": 3623,
+    "title": "Mission: Impossible II",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "year": 2000,
+    "imdbId": "0120755",
+    "tmdbId": 955
+  },
+  {
+    "movieId": 3624,
+    "title": "Shanghai Noon",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Western"
+    ],
+    "year": 2000,
+    "imdbId": "0184894",
+    "tmdbId": 8584
+  },
+  {
+    "movieId": 3633,
+    "title": "On Her Majesty's Secret Service",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Romance",
+      "Thriller"
+    ],
+    "year": 1969,
+    "imdbId": "0064757",
+    "tmdbId": 668
+  },
+  {
+    "movieId": 3639,
+    "title": "Man with the Golden Gun, The",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "year": 1974,
+    "imdbId": "0071807",
+    "tmdbId": 682
+  },
+  {
+    "movieId": 3649,
+    "title": "American Gigolo",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1980,
+    "imdbId": "0080365",
+    "tmdbId": 2768
+  },
+  {
+    "movieId": 3671,
+    "title": "Blazing Saddles",
+    "genres": [
+      "Comedy",
+      "Western"
+    ],
+    "year": 1974,
+    "imdbId": "0071230",
+    "tmdbId": 11072
+  },
+  {
+    "movieId": 3697,
+    "title": "Predator 2",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 1990,
+    "imdbId": "0100403",
+    "tmdbId": 169
+  },
+  {
+    "movieId": 3698,
+    "title": "Running Man, The",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "year": 1987,
+    "imdbId": "0093894",
+    "tmdbId": 865
+  },
+  {
+    "movieId": 3702,
+    "title": "Mad Max",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "year": 1979,
+    "imdbId": "0079501",
+    "tmdbId": 9659
+  },
+  {
+    "movieId": 3703,
+    "title": "Road Warrior, The (Mad Max 2)",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 1981,
+    "imdbId": "0082694",
+    "tmdbId": 8810
+  },
+  {
+    "movieId": 3729,
+    "title": "Shaft",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 1971,
+    "imdbId": "0067741",
+    "tmdbId": 482
+  },
+  {
+    "movieId": 3735,
+    "title": "Serpico",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "year": 1973,
+    "imdbId": "0070666",
+    "tmdbId": 9040
+  },
+  {
+    "movieId": 3740,
+    "title": "Big Trouble in Little China",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "year": 1986,
+    "imdbId": "0090728",
+    "tmdbId": 6978
+  },
+  {
+    "movieId": 3744,
+    "title": "Shaft",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "year": 2000,
+    "imdbId": "0162650",
+    "tmdbId": 479
+  },
+  {
+    "movieId": 3751,
+    "title": "Chicken Run",
+    "genres": [
+      "Animation",
+      "Children",
+      "Comedy"
+    ],
+    "year": 2000,
+    "imdbId": "0120630",
+    "tmdbId": 7443
+  },
+  {
+    "movieId": 3783,
+    "title": "Croupier",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "year": 1998,
+    "imdbId": "0159382",
+    "tmdbId": 12706
+  },
+  {
+    "movieId": 3793,
+    "title": "X-Men",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "year": 2000,
+    "imdbId": "0120903",
+    "tmdbId": 36657
+  },
+  {
+    "movieId": 3809,
+    "title": "What About Bob?",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1991,
+    "imdbId": "0103241",
+    "tmdbId": 10276
+  },
+  {
+    "movieId": 3822,
+    "title": "Girl on the Bridge, The (Fille sur le pont, La)",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "year": 1999,
+    "imdbId": "0144201",
+    "tmdbId": 10401
+  },
+  {
+    "movieId": 3831,
+    "title": "Saving Grace",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 2000,
+    "imdbId": "0195234",
+    "tmdbId": 2360
+  },
+  {
+    "movieId": 3840,
+    "title": "Pumpkinhead",
+    "genres": [
+      "Horror"
+    ],
+    "year": 1988,
+    "imdbId": "0095925",
+    "tmdbId": 26515
+  },
+  {
+    "movieId": 3844,
+    "title": "Steel Magnolias",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1989,
+    "imdbId": "0098384",
+    "tmdbId": 10860
+  },
+  {
+    "movieId": 3861,
+    "title": "Replacements, The",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 2000,
+    "imdbId": "0191397",
+    "tmdbId": 10393
+  },
+  {
+    "movieId": 3893,
+    "title": "Nurse Betty",
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Drama",
+      "Romance",
+      "Thriller"
+    ],
+    "year": 2000,
+    "imdbId": "0171580",
+    "tmdbId": 10480
+  },
+  {
+    "movieId": 3911,
+    "title": "Best in Show",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 2000,
+    "imdbId": "0218839",
+    "tmdbId": 13785
+  },
+  {
+    "movieId": 3950,
+    "title": "Tigerland",
+    "genres": [
+      "Drama"
+    ],
+    "year": 2000,
+    "imdbId": "0170691",
+    "tmdbId": 10687
+  },
+  {
+    "movieId": 3979,
+    "title": "Little Nicky",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 2000,
+    "imdbId": "0185431",
+    "tmdbId": 9678
+  },
+  {
+    "movieId": 3980,
+    "title": "Men of Honor",
+    "genres": [
+      "Drama"
+    ],
+    "year": 2000,
+    "imdbId": "0203019",
+    "tmdbId": 11978
+  },
+  {
+    "movieId": 3994,
+    "title": "Unbreakable",
+    "genres": [
+      "Drama",
+      "Sci-Fi"
+    ],
+    "year": 2000,
+    "imdbId": "0217869",
+    "tmdbId": 9741
+  },
+  {
+    "movieId": 3996,
+    "title": "Crouching Tiger, Hidden Dragon (Wo hu cang long)",
+    "genres": [
+      "Action",
+      "Drama",
+      "Romance"
+    ],
+    "year": 2000,
+    "imdbId": "0190332",
+    "tmdbId": 146
+  },
+  {
+    "movieId": 4002,
+    "title": "Planes, Trains & Automobiles",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1987,
+    "imdbId": "0093748",
+    "tmdbId": 2609
+  },
+  {
+    "movieId": 4006,
+    "title": "Transformers: The Movie",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Sci-Fi"
+    ],
+    "year": 1986,
+    "imdbId": "0092106",
+    "tmdbId": 1857
+  },
+  {
+    "movieId": 4011,
+    "title": "Snatch",
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Thriller"
+    ],
+    "year": 2000,
+    "imdbId": "0208092",
+    "tmdbId": 107
+  },
+  {
+    "movieId": 4022,
+    "title": "Cast Away",
+    "genres": [
+      "Drama"
+    ],
+    "year": 2000,
+    "imdbId": "0162222",
+    "tmdbId": 8358
+  },
+  {
+    "movieId": 4023,
+    "title": "Family Man, The",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 2000,
+    "imdbId": "0218967",
+    "tmdbId": 5994
+  },
+  {
+    "movieId": 4027,
+    "title": "O Brother, Where Art Thou?",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Crime"
+    ],
+    "year": 2000,
+    "imdbId": "0190590",
+    "tmdbId": 134
+  },
+  {
+    "movieId": 4040,
+    "title": "Don't Tell Mom the Babysitter's Dead",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1991,
+    "imdbId": "0101757",
+    "tmdbId": 15413
+  },
+  {
+    "movieId": 4041,
+    "title": "Officer and a Gentleman, An",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "year": 1982,
+    "imdbId": "0084434",
+    "tmdbId": 2623
+  },
+  {
+    "movieId": 4054,
+    "title": "Save the Last Dance",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "year": 2001,
+    "imdbId": "0206275",
+    "tmdbId": 9816
+  },
+  {
+    "movieId": 4056,
+    "title": "Pledge, The",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 2001,
+    "imdbId": "0237572",
+    "tmdbId": 5955
+  },
+  {
+    "movieId": 4069,
+    "title": "Wedding Planner, The",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 2001,
+    "imdbId": "0209475",
+    "tmdbId": 2018
+  },
+  {
+    "movieId": 4093,
+    "title": "Cop",
+    "genres": [
+      "Thriller"
+    ],
+    "year": 1988,
+    "imdbId": "0092783",
+    "tmdbId": 31701
+  },
+  {
+    "movieId": 4193,
+    "title": "Fantasticks, The",
+    "genres": [
+      "Musical"
+    ],
+    "year": 1995,
+    "imdbId": "0113026",
+    "tmdbId": 62127
+  },
+  {
+    "movieId": 4223,
+    "title": "Enemy at the Gates",
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "year": 2001,
+    "imdbId": "0215750",
+    "tmdbId": 853
+  },
+  {
+    "movieId": 4226,
+    "title": "Memento",
+    "genres": [
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 2000,
+    "imdbId": "0209144",
+    "tmdbId": 77
+  },
+  {
+    "movieId": 4232,
+    "title": "Spy Kids",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Children",
+      "Comedy"
+    ],
+    "year": 2001,
+    "imdbId": "0227538",
+    "tmdbId": 10054
+  },
+  {
+    "movieId": 4235,
+    "title": "Amores Perros (Love's a Bitch)",
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "year": 2000,
+    "imdbId": "0245712",
+    "tmdbId": 55
+  },
+  {
+    "movieId": 4247,
+    "title": "Joe Dirt",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Mystery",
+      "Romance"
+    ],
+    "year": 2001,
+    "imdbId": "0245686",
+    "tmdbId": 10956
+  },
+  {
+    "movieId": 4262,
+    "title": "Scarface",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "year": 1983,
+    "imdbId": "0086250",
+    "tmdbId": 111
+  },
+  {
+    "movieId": 4299,
+    "title": "Knight's Tale, A",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Romance"
+    ],
+    "year": 2001,
+    "imdbId": "0183790",
+    "tmdbId": 9476
+  },
+  {
+    "movieId": 4300,
+    "title": "Bread and Roses",
+    "genres": [
+      "Drama"
+    ],
+    "year": 2000,
+    "imdbId": "0212826",
+    "tmdbId": 37691
+  },
+  {
+    "movieId": 4306,
+    "title": "Shrek",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Comedy",
+      "Fantasy",
+      "Romance"
+    ],
+    "year": 2001,
+    "imdbId": "0126029",
+    "tmdbId": 808
+  },
+  {
+    "movieId": 4322,
+    "title": "Eight Men Out",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1988,
+    "imdbId": "0095082",
+    "tmdbId": 13554
+  },
+  {
+    "movieId": 4333,
+    "title": "Throw Momma from the Train",
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "year": 1987,
+    "imdbId": "0094142",
+    "tmdbId": 11896
+  },
+  {
+    "movieId": 4344,
+    "title": "Swordfish",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "year": 2001,
+    "imdbId": "0244244",
+    "tmdbId": 9705
+  },
+  {
+    "movieId": 4368,
+    "title": "Dr. Dolittle 2",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 2001,
+    "imdbId": "0240462",
+    "tmdbId": 10808
+  },
+  {
+    "movieId": 4438,
+    "title": "Fist of Fury (Chinese Connection, The) (Jing wu men)",
+    "genres": [
+      "Action",
+      "Drama",
+      "Romance",
+      "Thriller"
+    ],
+    "year": 1972,
+    "imdbId": "0068767",
+    "tmdbId": 11713
+  },
+  {
+    "movieId": 4489,
+    "title": "Coming to America",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 1988,
+    "imdbId": "0094898",
+    "tmdbId": 9602
+  },
+  {
+    "movieId": 4571,
+    "title": "Bill & Ted's Excellent Adventure",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "year": 1989,
+    "imdbId": "0096928",
+    "tmdbId": 1648
+  },
+  {
+    "movieId": 4605,
+    "title": "How to Get Ahead in Advertising",
+    "genres": [
+      "Comedy",
+      "Fantasy"
+    ],
+    "year": 1989,
+    "imdbId": "0097531",
+    "tmdbId": 14776
+  },
+  {
+    "movieId": 4653,
+    "title": "Return of the Musketeers, The",
+    "genres": [
+      "Adventure",
+      "Comedy"
+    ],
+    "year": 1989,
+    "imdbId": "0098194",
+    "tmdbId": 41946
+  },
+  {
+    "movieId": 4670,
+    "title": "Stepfather, The",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "year": 1987,
+    "imdbId": "0094035",
+    "tmdbId": 25155
+  },
+  {
+    "movieId": 4681,
+    "title": "War of the Roses, The",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 1989,
+    "imdbId": "0098621",
+    "tmdbId": 249
+  },
+  {
+    "movieId": 4782,
+    "title": "Sidewalks of New York",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 2001,
+    "imdbId": "0239986",
+    "tmdbId": 31016
+  },
+  {
+    "movieId": 4816,
+    "title": "Zoolander",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 2001,
+    "imdbId": "0196229",
+    "tmdbId": 9398
+  },
+  {
+    "movieId": 4855,
+    "title": "Dirty Harry",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "year": 1971,
+    "imdbId": "0066999",
+    "tmdbId": 984
+  },
+  {
+    "movieId": 4873,
+    "title": "Waking Life",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Fantasy"
+    ],
+    "year": 2001,
+    "imdbId": "0243017",
+    "tmdbId": 9081
+  },
+  {
+    "movieId": 4878,
+    "title": "Donnie Darko",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 2001,
+    "imdbId": "0246578",
+    "tmdbId": 141
+  },
+  {
+    "movieId": 4888,
+    "title": "Tape",
+    "genres": [
+      "Drama"
+    ],
+    "year": 2001,
+    "imdbId": "0275719",
+    "tmdbId": 23949
+  },
+  {
+    "movieId": 4901,
+    "title": "Spy Game",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 2001,
+    "imdbId": "0266987",
+    "tmdbId": 1535
+  },
+  {
+    "movieId": 4974,
+    "title": "Not Another Teen Movie",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 2001,
+    "imdbId": "0277371",
+    "tmdbId": 11397
+  },
+  {
+    "movieId": 4995,
+    "title": "Beautiful Mind, A",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "year": 2001,
+    "imdbId": "0268978",
+    "tmdbId": 453
+  },
+  {
+    "movieId": 5060,
+    "title": "M*A*S*H (a.k.a. MASH)",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "War"
+    ],
+    "year": 1970,
+    "imdbId": "0066026",
+    "tmdbId": 651
+  },
+  {
+    "movieId": 5064,
+    "title": "The Count of Monte Cristo",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 2002,
+    "imdbId": "0245844",
+    "tmdbId": 11362
+  },
+  {
+    "movieId": 5072,
+    "title": "Metropolis",
+    "genres": [
+      "Animation",
+      "Sci-Fi"
+    ],
+    "year": 2001,
+    "imdbId": "0293416",
+    "tmdbId": 9606
+  },
+  {
+    "movieId": 5135,
+    "title": "Monsoon Wedding",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 2001,
+    "imdbId": "0265343",
+    "tmdbId": 480
+  },
+  {
+    "movieId": 5171,
+    "title": "Time Machine, The",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "year": 2002,
+    "imdbId": "0268695",
+    "tmdbId": 2135
+  },
+  {
+    "movieId": 5218,
+    "title": "Ice Age",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Comedy"
+    ],
+    "year": 2002,
+    "imdbId": "0268380",
+    "tmdbId": 425
+  },
+  {
+    "movieId": 5225,
+    "title": "And Your Mother Too (Y tu mamá también)",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "year": 2001,
+    "imdbId": "0245574",
+    "tmdbId": 1391
+  },
+  {
+    "movieId": 5294,
+    "title": "Frailty",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 2001,
+    "imdbId": "0264616",
+    "tmdbId": 12149
+  },
+  {
+    "movieId": 5418,
+    "title": "Bourne Identity, The",
+    "genres": [
+      "Action",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 2002,
+    "imdbId": "0258463",
+    "tmdbId": 2501
+  },
+  {
+    "movieId": 5444,
+    "title": "Lilo & Stitch",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Sci-Fi"
+    ],
+    "year": 2002,
+    "imdbId": "0275847",
+    "tmdbId": 11544
+  },
+  {
+    "movieId": 5445,
+    "title": "Minority Report",
+    "genres": [
+      "Action",
+      "Crime",
+      "Mystery",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 2002,
+    "imdbId": "0181689",
+    "tmdbId": 180
+  },
+  {
+    "movieId": 5460,
+    "title": "Powerpuff Girls, The",
+    "genres": [
+      "Action",
+      "Animation",
+      "Children",
+      "Comedy"
+    ],
+    "year": 2002,
+    "imdbId": "0289408",
+    "tmdbId": 59387
+  },
+  {
+    "movieId": 5481,
+    "title": "Austin Powers in Goldmember",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 2002,
+    "imdbId": "0295178",
+    "tmdbId": 818
+  },
+  {
+    "movieId": 5505,
+    "title": "Good Girl, The",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 2002,
+    "imdbId": "0279113",
+    "tmdbId": 9962
+  },
+  {
+    "movieId": 5585,
+    "title": "Ernest Scared Stupid",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1991,
+    "imdbId": "0101821",
+    "tmdbId": 32685
+  },
+  {
+    "movieId": 5619,
+    "title": "Trials of Henry Kissinger, The",
+    "genres": [
+      "Documentary"
+    ],
+    "year": 2002,
+    "imdbId": "0326306",
+    "tmdbId": 54714
+  },
+  {
+    "movieId": 5630,
+    "title": "Red Dragon",
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 2002,
+    "imdbId": "0289765",
+    "tmdbId": 9533
+  },
+  {
+    "movieId": 5816,
+    "title": "Harry Potter and the Chamber of Secrets",
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "year": 2002,
+    "imdbId": "0295297",
+    "tmdbId": 672
+  },
+  {
+    "movieId": 5952,
+    "title": "Lord of the Rings: The Two Towers, The",
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "year": 2002,
+    "imdbId": "0167261",
+    "tmdbId": 121
+  },
+  {
+    "movieId": 5956,
+    "title": "Gangs of New York",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "year": 2002,
+    "imdbId": "0217505",
+    "tmdbId": 3131
+  },
+  {
+    "movieId": 5969,
+    "title": "My Girl 2",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 1994,
+    "imdbId": "0110613",
+    "tmdbId": 11317
+  },
+  {
+    "movieId": 5989,
+    "title": "Catch Me If You Can",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "year": 2002,
+    "imdbId": "0264464",
+    "tmdbId": 640
+  },
+  {
+    "movieId": 5995,
+    "title": "Pianist, The",
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "year": 2002,
+    "imdbId": "0253474",
+    "tmdbId": 423
+  },
+  {
+    "movieId": 6012,
+    "title": "Guy Thing, A",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 2003,
+    "imdbId": "0295289",
+    "tmdbId": 9582
+  },
+  {
+    "movieId": 6016,
+    "title": "City of God (Cidade de Deus)",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 2002,
+    "imdbId": "0317248",
+    "tmdbId": 598
+  },
+  {
+    "movieId": 6212,
+    "title": "Bringing Down the House",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 2003,
+    "imdbId": "0305669",
+    "tmdbId": 10678
+  },
+  {
+    "movieId": 6218,
+    "title": "Bend It Like Beckham",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 2002,
+    "imdbId": "0286499",
+    "tmdbId": 455
+  },
+  {
+    "movieId": 6264,
+    "title": "Core, The",
+    "genres": [
+      "Action",
+      "Drama",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 2003,
+    "imdbId": "0298814",
+    "tmdbId": 9341
+  },
+  {
+    "movieId": 6322,
+    "title": "Confidence",
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "year": 2003,
+    "imdbId": "0310910",
+    "tmdbId": 10743
+  },
+  {
+    "movieId": 6323,
+    "title": "Identity",
+    "genres": [
+      "Crime",
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 2003,
+    "imdbId": "0309698",
+    "tmdbId": 2832
+  },
+  {
+    "movieId": 6333,
+    "title": "X2: X-Men United",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 2003,
+    "imdbId": "0290334",
+    "tmdbId": 36658
+  },
+  {
+    "movieId": 6373,
+    "title": "Bruce Almighty",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "year": 2003,
+    "imdbId": "0315327",
+    "tmdbId": 310
+  },
+  {
+    "movieId": 6377,
+    "title": "Finding Nemo",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Comedy"
+    ],
+    "year": 2003,
+    "imdbId": "0266543",
+    "tmdbId": 12
+  },
+  {
+    "movieId": 6378,
+    "title": "Italian Job, The",
+    "genres": [
+      "Action",
+      "Crime"
+    ],
+    "year": 2003,
+    "imdbId": "0317740",
+    "tmdbId": 9654
+  },
+  {
+    "movieId": 6383,
+    "title": "2 Fast 2 Furious (Fast and the Furious 2, The)",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "year": 2003,
+    "imdbId": "0322259",
+    "tmdbId": 584
+  },
+  {
+    "movieId": 6482,
+    "title": "Dumb and Dumberer: When Harry Met Lloyd",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 2003,
+    "imdbId": "0329028",
+    "tmdbId": 10152
+  },
+  {
+    "movieId": 6503,
+    "title": "Charlie's Angels: Full Throttle",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Crime",
+      "Thriller"
+    ],
+    "year": 2003,
+    "imdbId": "0305357",
+    "tmdbId": 9471
+  },
+  {
+    "movieId": 6539,
+    "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "year": 2003,
+    "imdbId": "0325980",
+    "tmdbId": 22
+  },
+  {
+    "movieId": 6588,
+    "title": "And Now... Ladies and Gentlemen...",
+    "genres": [
+      "Romance",
+      "Thriller"
+    ],
+    "year": 2002,
+    "imdbId": "0283883",
+    "tmdbId": 50350
+  },
+  {
+    "movieId": 6617,
+    "title": "Open Range",
+    "genres": [
+      "Western"
+    ],
+    "year": 2003,
+    "imdbId": "0316356",
+    "tmdbId": 2055
+  },
+  {
+    "movieId": 6696,
+    "title": "Bollywood/Hollywood",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Musical",
+      "Romance"
+    ],
+    "year": 2002,
+    "imdbId": "0303785",
+    "tmdbId": 333
+  },
+  {
+    "movieId": 6755,
+    "title": "Bubba Ho-tep",
+    "genres": [
+      "Comedy",
+      "Horror"
+    ],
+    "year": 2002,
+    "imdbId": "0281686",
+    "tmdbId": 9707
+  },
+  {
+    "movieId": 6765,
+    "title": "Under the Tuscan Sun",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 2003,
+    "imdbId": "0328589",
+    "tmdbId": 10934
+  },
+  {
+    "movieId": 6787,
+    "title": "All the President's Men",
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "year": 1976,
+    "imdbId": "0074119",
+    "tmdbId": 891
+  },
+  {
+    "movieId": 6800,
+    "title": "Cobra",
+    "genres": [
+      "Action",
+      "Crime"
+    ],
+    "year": 1986,
+    "imdbId": "0090859",
+    "tmdbId": 9874
+  },
+  {
+    "movieId": 6807,
+    "title": "Monty Python's The Meaning of Life",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1983,
+    "imdbId": "0085959",
+    "tmdbId": 4543
+  },
+  {
+    "movieId": 6863,
+    "title": "School of Rock",
+    "genres": [
+      "Comedy",
+      "Musical"
+    ],
+    "year": 2003,
+    "imdbId": "0332379",
+    "tmdbId": 1584
+  },
+  {
+    "movieId": 6870,
+    "title": "Mystic River",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "year": 2003,
+    "imdbId": "0327056",
+    "tmdbId": 322
+  },
+  {
+    "movieId": 6879,
+    "title": "Runaway Jury",
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "year": 2003,
+    "imdbId": "0313542",
+    "tmdbId": 11329
+  },
+  {
+    "movieId": 6880,
+    "title": "Texas Chainsaw Massacre, The",
+    "genres": [
+      "Horror"
+    ],
+    "year": 2003,
+    "imdbId": "0324216",
+    "tmdbId": 9373
+  },
+  {
+    "movieId": 6936,
+    "title": "Elf",
+    "genres": [
+      "Children",
+      "Comedy",
+      "Fantasy"
+    ],
+    "year": 2003,
+    "imdbId": "0319343",
+    "tmdbId": 10719
+  },
+  {
+    "movieId": 6942,
+    "title": "Love Actually",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 2003,
+    "imdbId": "0314331",
+    "tmdbId": 508
+  },
+  {
+    "movieId": 6947,
+    "title": "Master and Commander: The Far Side of the World",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "War"
+    ],
+    "year": 2003,
+    "imdbId": "0311113",
+    "tmdbId": 8619
+  },
+  {
+    "movieId": 6953,
+    "title": "21 Grams",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery",
+      "Romance",
+      "Thriller"
+    ],
+    "year": 2003,
+    "imdbId": "0315733",
+    "tmdbId": 470
+  },
+  {
+    "movieId": 6985,
+    "title": "Passion of Joan of Arc, The (Passion de Jeanne d'Arc, La)",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1928,
+    "imdbId": "0019254",
+    "tmdbId": 780
+  },
+  {
+    "movieId": 7007,
+    "title": "Last Boy Scout, The",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 1991,
+    "imdbId": "0102266",
+    "tmdbId": 9319
+  },
+  {
+    "movieId": 7013,
+    "title": "Night of the Hunter, The",
+    "genres": [
+      "Drama",
+      "Film-Noir",
+      "Thriller"
+    ],
+    "year": 1955,
+    "imdbId": "0048424",
+    "tmdbId": 3112
+  },
+  {
+    "movieId": 7022,
+    "title": "Battle Royale (Batoru rowaiaru)",
+    "genres": [
+      "Action",
+      "Drama",
+      "Horror",
+      "Thriller"
+    ],
+    "year": 2000,
+    "imdbId": "0266308",
+    "tmdbId": 3176
+  },
+  {
+    "movieId": 7090,
+    "title": "Hero (Ying xiong)",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "year": 2002,
+    "imdbId": "0299977",
+    "tmdbId": 79
+  },
+  {
+    "movieId": 7091,
+    "title": "Horse Feathers",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1932,
+    "imdbId": "0023027",
+    "tmdbId": 13912
+  },
+  {
+    "movieId": 7147,
+    "title": "Big Fish",
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "year": 2003,
+    "imdbId": "0319061",
+    "tmdbId": 587
+  },
+  {
+    "movieId": 7153,
+    "title": "Lord of the Rings: The Return of the King, The",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "year": 2003,
+    "imdbId": "0167260",
+    "tmdbId": 122
+  },
+  {
+    "movieId": 7176,
+    "title": "Crimson Gold (Talaye sorgh)",
+    "genres": [
+      "Drama"
+    ],
+    "year": 2003,
+    "imdbId": "0371280",
+    "tmdbId": 40427
+  },
+  {
+    "movieId": 7254,
+    "title": "The Butterfly Effect",
+    "genres": [
+      "Drama",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 2004,
+    "imdbId": "0289879",
+    "tmdbId": 1954
+  },
+  {
+    "movieId": 7323,
+    "title": "Good bye, Lenin!",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 2003,
+    "imdbId": "0301357",
+    "tmdbId": 338
+  },
+  {
+    "movieId": 7324,
+    "title": "Hidalgo",
+    "genres": [
+      "Adventure",
+      "Drama"
+    ],
+    "year": 2004,
+    "imdbId": "0317648",
+    "tmdbId": 2023
+  },
+  {
+    "movieId": 7325,
+    "title": "Starsky & Hutch",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime",
+      "Thriller"
+    ],
+    "year": 2004,
+    "imdbId": "0335438",
+    "tmdbId": 9384
+  },
+  {
+    "movieId": 7380,
+    "title": "Ella Enchanted",
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Romance"
+    ],
+    "year": 2004,
+    "imdbId": "0327679",
+    "tmdbId": 14442
+  },
+  {
+    "movieId": 7438,
+    "title": "Kill Bill: Vol. 2",
+    "genres": [
+      "Action",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 2004,
+    "imdbId": "0378194",
+    "tmdbId": 393
+  },
+  {
+    "movieId": 7444,
+    "title": "13 Going on 30",
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Romance"
+    ],
+    "year": 2004,
+    "imdbId": "0337563",
+    "tmdbId": 10096
+  },
+  {
+    "movieId": 7573,
+    "title": "Never Say Never Again",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "year": 1983,
+    "imdbId": "0086006",
+    "tmdbId": 36670
+  },
+  {
+    "movieId": 7581,
+    "title": "Fountainhead, The",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1949,
+    "imdbId": "0041386",
+    "tmdbId": 24650
+  },
+  {
+    "movieId": 7743,
+    "title": "Explorers",
+    "genres": [
+      "Adventure",
+      "Children",
+      "Sci-Fi"
+    ],
+    "year": 1985,
+    "imdbId": "0089114",
+    "tmdbId": 9872
+  },
+  {
+    "movieId": 7749,
+    "title": "Weekend (a.k.a. Le Week-end) (Week End)",
+    "genres": [
+      "Drama"
+    ],
+    "year": 1967,
+    "imdbId": "0062480",
+    "tmdbId": 8075
+  },
+  {
+    "movieId": 7781,
+    "title": "Twister",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 1990,
+    "imdbId": "0096321",
+    "tmdbId": 77780
+  },
+  {
+    "movieId": 7894,
+    "title": "Duck, You Sucker",
+    "genres": [
+      "Action",
+      "Western"
+    ],
+    "year": 1971,
+    "imdbId": "0067140",
+    "tmdbId": 336
+  },
+  {
+    "movieId": 8014,
+    "title": "Spring, Summer, Fall, Winter... and Spring (Bom yeoreum gaeul gyeoul geurigo bom)",
+    "genres": [
+      "Drama"
+    ],
+    "year": 2003,
+    "imdbId": "0374546",
+    "tmdbId": 113
+  },
+  {
+    "movieId": 8169,
+    "title": "*batteries not included",
+    "genres": [
+      "Children",
+      "Comedy",
+      "Fantasy",
+      "Sci-Fi"
+    ],
+    "year": 1987,
+    "imdbId": "0092494",
+    "tmdbId": 11548
+  },
+  {
+    "movieId": 8207,
+    "title": "Day of the Jackal, The",
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "year": 1973,
+    "imdbId": "0069947",
+    "tmdbId": 4909
+  },
+  {
+    "movieId": 8336,
+    "title": "Major and the Minor, The",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 1942,
+    "imdbId": "0035019",
+    "tmdbId": 39871
+  },
+  {
+    "movieId": 8383,
+    "title": "Hope Springs",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 2003,
+    "imdbId": "0314431",
+    "tmdbId": 21544
+  },
+  {
+    "movieId": 8507,
+    "title": "Freaks",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Horror"
+    ],
+    "year": 1932,
+    "imdbId": "0022913",
+    "tmdbId": 136
+  },
+  {
+    "movieId": 8581,
+    "title": "Pirates of Silicon Valley",
+    "genres": [
+      "Documentary",
+      "Drama"
+    ],
+    "year": 1999,
+    "imdbId": "0168122",
+    "tmdbId": 3293
+  },
+  {
+    "movieId": 8604,
+    "title": "Taxi",
+    "genres": [
+      "Action",
+      "Comedy"
+    ],
+    "year": 1998,
+    "imdbId": "0152930",
+    "tmdbId": 2330
+  },
+  {
+    "movieId": 8641,
+    "title": "Anchorman: The Legend of Ron Burgundy",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 2004,
+    "imdbId": "0357413",
+    "tmdbId": 8699
+  },
+  {
+    "movieId": 8645,
+    "title": "Maria Full of Grace (Maria, Llena eres de gracia)",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "year": 2004,
+    "imdbId": "0390221",
+    "tmdbId": 436
+  },
+  {
+    "movieId": 8781,
+    "title": "Manchurian Candidate, The",
+    "genres": [
+      "Thriller"
+    ],
+    "year": 2004,
+    "imdbId": "0368008",
+    "tmdbId": 14462
+  },
+  {
+    "movieId": 8798,
+    "title": "Collateral",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 2004,
+    "imdbId": "0369339",
+    "tmdbId": 1538
+  },
+  {
+    "movieId": 8807,
+    "title": "Harold and Kumar Go to White Castle",
+    "genres": [
+      "Adventure",
+      "Comedy"
+    ],
+    "year": 2004,
+    "imdbId": "0366551",
+    "tmdbId": 11282
+  },
+  {
+    "movieId": 8808,
+    "title": "Princess Diaries 2: Royal Engagement, The",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 2004,
+    "imdbId": "0368933",
+    "tmdbId": 11130
+  },
+  {
+    "movieId": 8914,
+    "title": "Primer",
+    "genres": [
+      "Drama",
+      "Sci-Fi"
+    ],
+    "year": 2004,
+    "imdbId": "0390384",
+    "tmdbId": 14337
+  },
+  {
+    "movieId": 8917,
+    "title": "Team America: World Police",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Animation",
+      "Comedy"
+    ],
+    "year": 2004,
+    "imdbId": "0372588",
+    "tmdbId": 3989
+  },
+  {
+    "movieId": 8937,
+    "title": "Friday Night Lights",
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "year": 2004,
+    "imdbId": "0390022",
+    "tmdbId": 13416
+  },
+  {
+    "movieId": 8958,
+    "title": "Ray",
+    "genres": [
+      "Drama"
+    ],
+    "year": 2004,
+    "imdbId": "0350258",
+    "tmdbId": 1677
+  },
+  {
+    "movieId": 8961,
+    "title": "Incredibles, The",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Animation",
+      "Children",
+      "Comedy"
+    ],
+    "year": 2004,
+    "imdbId": "0317705",
+    "tmdbId": 9806
+  },
+  {
+    "movieId": 8969,
+    "title": "Bridget Jones: The Edge of Reason",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 2004,
+    "imdbId": "0317198",
+    "tmdbId": 9801
+  },
+  {
+    "movieId": 8972,
+    "title": "National Treasure",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 2004,
+    "imdbId": "0368891",
+    "tmdbId": 2059
+  },
+  {
+    "movieId": 8984,
+    "title": "Ocean's Twelve",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime",
+      "Thriller"
+    ],
+    "year": 2004,
+    "imdbId": "0349903",
+    "tmdbId": 163
+  },
+  {
+    "movieId": 25746,
+    "title": "Hunchback of Notre Dame, The",
+    "genres": [
+      "Drama",
+      "Horror"
+    ],
+    "year": 1923,
+    "imdbId": "0014142",
+    "tmdbId": 18987
+  },
+  {
+    "movieId": 26152,
+    "title": "Batman",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "year": 1966,
+    "imdbId": "0060153",
+    "tmdbId": 2661
+  },
+  {
+    "movieId": 26662,
+    "title": "Kiki's Delivery Service (Majo no takkyûbin)",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Drama",
+      "Fantasy"
+    ],
+    "year": 1989,
+    "imdbId": "0097814",
+    "tmdbId": 16859
+  },
+  {
+    "movieId": 26999,
+    "title": "Lion King II: Simba's Pride, The",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Musical",
+      "Romance"
+    ],
+    "year": 1998,
+    "imdbId": "0120131",
+    "tmdbId": 9732
+  },
+  {
+    "movieId": 27664,
+    "title": "Brown Bunny, The",
+    "genres": [
+      "Drama"
+    ],
+    "year": 2003,
+    "imdbId": "0330099",
+    "tmdbId": 12703
+  },
+  {
+    "movieId": 27869,
+    "title": "Tae Guk Gi: The Brotherhood of War (Taegukgi hwinalrimyeo)",
+    "genres": [
+      "Action",
+      "Drama",
+      "War"
+    ],
+    "year": 2004,
+    "imdbId": "0386064",
+    "tmdbId": 11658
+  },
+  {
+    "movieId": 31433,
+    "title": "Wedding Date, The",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 2005,
+    "imdbId": "0372532",
+    "tmdbId": 6961
+  },
+  {
+    "movieId": 31696,
+    "title": "Constantine",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Horror",
+      "Thriller"
+    ],
+    "year": 2005,
+    "imdbId": "0360486",
+    "tmdbId": 561
+  },
+  {
+    "movieId": 31702,
+    "title": "Turtles Can Fly (Lakposhtha hâm parvaz mikonand)",
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "year": 2004,
+    "imdbId": "0424227",
+    "tmdbId": 8340
+  },
+  {
+    "movieId": 31878,
+    "title": "Kung Fu Hustle (Gong fu)",
+    "genres": [
+      "Action",
+      "Comedy"
+    ],
+    "year": 2004,
+    "imdbId": "0373074",
+    "tmdbId": 9470
+  },
+  {
+    "movieId": 32017,
+    "title": "Pacifier, The",
+    "genres": [
+      "Action",
+      "Comedy"
+    ],
+    "year": 2005,
+    "imdbId": "0395699",
+    "tmdbId": 10022
+  },
+  {
+    "movieId": 32587,
+    "title": "Sin City",
+    "genres": [
+      "Action",
+      "Crime",
+      "Film-Noir",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 2005,
+    "imdbId": "0401792",
+    "tmdbId": 187
+  },
+  {
+    "movieId": 33166,
+    "title": "Crash",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "year": 2004,
+    "imdbId": "0375679",
+    "tmdbId": 1640
+  },
+  {
+    "movieId": 33615,
+    "title": "Madagascar",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Comedy"
+    ],
+    "year": 2005,
+    "imdbId": "0351283",
+    "tmdbId": 953
+  },
+  {
+    "movieId": 33639,
+    "title": "Mad Hot Ballroom",
+    "genres": [
+      "Children",
+      "Documentary"
+    ],
+    "year": 2005,
+    "imdbId": "0438205",
+    "tmdbId": 14358
+  },
+  {
+    "movieId": 33672,
+    "title": "Lords of Dogtown",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Drama"
+    ],
+    "year": 2005,
+    "imdbId": "0355702",
+    "tmdbId": 9787
+  },
+  {
+    "movieId": 33794,
+    "title": "Batman Begins",
+    "genres": [
+      "Action",
+      "Crime",
+      "IMAX"
+    ],
+    "year": 2005,
+    "imdbId": "0372784",
+    "tmdbId": 272
+  },
+  {
+    "movieId": 33826,
+    "title": "Saint Ralph",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 2004,
+    "imdbId": "0384488",
+    "tmdbId": 25248
+  },
+  {
+    "movieId": 34162,
+    "title": "Wedding Crashers",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 2005,
+    "imdbId": "0396269",
+    "tmdbId": 9522
+  },
+  {
+    "movieId": 34405,
+    "title": "Serenity",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "year": 2005,
+    "imdbId": "0379786",
+    "tmdbId": 16320
+  },
+  {
+    "movieId": 35957,
+    "title": "Red Eye",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "year": 2005,
+    "imdbId": "0421239",
+    "tmdbId": 11460
+  },
+  {
+    "movieId": 36519,
+    "title": "Transporter 2",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "year": 2005,
+    "imdbId": "0388482",
+    "tmdbId": 9335
+  },
+  {
+    "movieId": 37240,
+    "title": "Why We Fight",
+    "genres": [
+      "Documentary"
+    ],
+    "year": 2005,
+    "imdbId": "0436971",
+    "tmdbId": 14286
+  },
+  {
+    "movieId": 37386,
+    "title": "Aeon Flux",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "year": 2005,
+    "imdbId": "0402022",
+    "tmdbId": 8202
+  },
+  {
+    "movieId": 37731,
+    "title": "Green Street Hooligans (a.k.a. Hooligans)",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "year": 2005,
+    "imdbId": "0385002",
+    "tmdbId": 8923
+  },
+  {
+    "movieId": 37733,
+    "title": "History of Violence, A",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 2005,
+    "imdbId": "0399146",
+    "tmdbId": 59
+  },
+  {
+    "movieId": 38038,
+    "title": "Wallace & Gromit in The Curse of the Were-Rabbit",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Comedy"
+    ],
+    "year": 2005,
+    "imdbId": "0312004",
+    "tmdbId": 533
+  },
+  {
+    "movieId": 39183,
+    "title": "Brokeback Mountain",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "year": 2005,
+    "imdbId": "0388795",
+    "tmdbId": 142
+  },
+  {
+    "movieId": 40629,
+    "title": "Pride & Prejudice",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "year": 2005,
+    "imdbId": "0414387",
+    "tmdbId": 4348
+  },
+  {
+    "movieId": 41997,
+    "title": "Munich",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 2005,
+    "imdbId": "0408306",
+    "tmdbId": 612
+  },
+  {
+    "movieId": 44191,
+    "title": "V for Vendetta",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Thriller",
+      "IMAX"
+    ],
+    "year": 2006,
+    "imdbId": "0434409",
+    "tmdbId": 752
+  },
+  {
+    "movieId": 44397,
+    "title": "Hills Have Eyes, The",
+    "genres": [
+      "Drama",
+      "Horror",
+      "Thriller"
+    ],
+    "year": 2006,
+    "imdbId": "0454841",
+    "tmdbId": 9792
+  },
+  {
+    "movieId": 44665,
+    "title": "Lucky Number Slevin",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "year": 2006,
+    "imdbId": "0425210",
+    "tmdbId": 186
+  },
+  {
+    "movieId": 44972,
+    "title": "Scary Movie 4",
+    "genres": [
+      "Comedy",
+      "Horror"
+    ],
+    "year": 2006,
+    "imdbId": "0362120",
+    "tmdbId": 4257
+  },
+  {
+    "movieId": 45431,
+    "title": "Over the Hedge",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Comedy"
+    ],
+    "year": 2006,
+    "imdbId": "0327084",
+    "tmdbId": 7518
+  },
+  {
+    "movieId": 45668,
+    "title": "Lake House, The",
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "year": 2006,
+    "imdbId": "0410297",
+    "tmdbId": 2044
+  },
+  {
+    "movieId": 45722,
+    "title": "Pirates of the Caribbean: Dead Man's Chest",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "year": 2006,
+    "imdbId": "0383574",
+    "tmdbId": 58
+  },
+  {
+    "movieId": 46578,
+    "title": "Little Miss Sunshine",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Drama"
+    ],
+    "year": 2006,
+    "imdbId": "0449059",
+    "tmdbId": 773
+  },
+  {
+    "movieId": 46972,
+    "title": "Night at the Museum",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Fantasy",
+      "IMAX"
+    ],
+    "year": 2006,
+    "imdbId": "0477347",
+    "tmdbId": 1593
+  },
+  {
+    "movieId": 47122,
+    "title": "John Tucker Must Die",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 2006,
+    "imdbId": "0455967",
+    "tmdbId": 9293
+  },
+  {
+    "movieId": 47200,
+    "title": "Crank",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "year": 2006,
+    "imdbId": "0479884",
+    "tmdbId": 1948
+  },
+  {
+    "movieId": 48516,
+    "title": "Departed, The",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 2006,
+    "imdbId": "0407887",
+    "tmdbId": 1422
+  },
+  {
+    "movieId": 48780,
+    "title": "Prestige, The",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 2006,
+    "imdbId": "0482571",
+    "tmdbId": 1124
+  },
+  {
+    "movieId": 48997,
+    "title": "Perfume: The Story of a Murderer",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 2006,
+    "imdbId": "0396171",
+    "tmdbId": 1427
+  },
+  {
+    "movieId": 49272,
+    "title": "Casino Royale",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "year": 2006,
+    "imdbId": "0381061",
+    "tmdbId": 36557
+  },
+  {
+    "movieId": 49530,
+    "title": "Blood Diamond",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Crime",
+      "Drama",
+      "Thriller",
+      "War"
+    ],
+    "year": 2006,
+    "imdbId": "0450259",
+    "tmdbId": 1372
+  },
+  {
+    "movieId": 50872,
+    "title": "Ratatouille",
+    "genres": [
+      "Animation",
+      "Children",
+      "Drama"
+    ],
+    "year": 2007,
+    "imdbId": "0382932",
+    "tmdbId": 2062
+  },
+  {
+    "movieId": 51540,
+    "title": "Zodiac",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 2007,
+    "imdbId": "0443706",
+    "tmdbId": 1949
+  },
+  {
+    "movieId": 53519,
+    "title": "Death Proof",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Crime",
+      "Horror",
+      "Thriller"
+    ],
+    "year": 2007,
+    "imdbId": "1028528",
+    "tmdbId": 1991
+  },
+  {
+    "movieId": 53972,
+    "title": "Live Free or Die Hard",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Crime",
+      "Thriller"
+    ],
+    "year": 2007,
+    "imdbId": "0337978",
+    "tmdbId": 1571
+  },
+  {
+    "movieId": 53996,
+    "title": "Transformers",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Thriller",
+      "IMAX"
+    ],
+    "year": 2007,
+    "imdbId": "0418279",
+    "tmdbId": 1858
+  },
+  {
+    "movieId": 54736,
+    "title": "Kingdom, The",
+    "genres": [
+      "Action",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 2007,
+    "imdbId": "0431197",
+    "tmdbId": 4349
+  },
+  {
+    "movieId": 54881,
+    "title": "King of Kong, The",
+    "genres": [
+      "Documentary"
+    ],
+    "year": 2007,
+    "imdbId": "0923752",
+    "tmdbId": 13958
+  },
+  {
+    "movieId": 54997,
+    "title": "3:10 to Yuma",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Western"
+    ],
+    "year": 2007,
+    "imdbId": "0381849",
+    "tmdbId": 5176
+  },
+  {
+    "movieId": 55247,
+    "title": "Into the Wild",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "year": 2007,
+    "imdbId": "0758758",
+    "tmdbId": 5915
+  },
+  {
+    "movieId": 55269,
+    "title": "Darjeeling Limited, The",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Drama"
+    ],
+    "year": 2007,
+    "imdbId": "0838221",
+    "tmdbId": 4538
+  },
+  {
+    "movieId": 55820,
+    "title": "No Country for Old Men",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "year": 2007,
+    "imdbId": "0477348",
+    "tmdbId": 6977
+  },
+  {
+    "movieId": 55830,
+    "title": "Be Kind Rewind",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 2008,
+    "imdbId": "0799934",
+    "tmdbId": 4953
+  },
+  {
+    "movieId": 56251,
+    "title": "Futurama: Bender's Big Score",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "year": 2007,
+    "imdbId": "0471711",
+    "tmdbId": 7249
+  },
+  {
+    "movieId": 56775,
+    "title": "National Treasure: Book of Secrets",
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "year": 2007,
+    "imdbId": "0465234",
+    "tmdbId": 6637
+  },
+  {
+    "movieId": 58025,
+    "title": "Jumper",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 2008,
+    "imdbId": "0489099",
+    "tmdbId": 8247
+  },
+  {
+    "movieId": 58425,
+    "title": "Heima",
+    "genres": [
+      "Documentary"
+    ],
+    "year": 2007,
+    "imdbId": "1094594",
+    "tmdbId": 14793
+  },
+  {
+    "movieId": 58554,
+    "title": "Class, The (Klass)",
+    "genres": [
+      "Drama"
+    ],
+    "year": 2007,
+    "imdbId": "0988108",
+    "tmdbId": 28205
+  },
+  {
+    "movieId": 59784,
+    "title": "Kung Fu Panda",
+    "genres": [
+      "Action",
+      "Animation",
+      "Children",
+      "Comedy",
+      "IMAX"
+    ],
+    "year": 2008,
+    "imdbId": "0441773",
+    "tmdbId": 9502
+  },
+  {
+    "movieId": 60069,
+    "title": "WALL·E",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Romance",
+      "Sci-Fi"
+    ],
+    "year": 2008,
+    "imdbId": "0910970",
+    "tmdbId": 10681
+  },
+  {
+    "movieId": 60072,
+    "title": "Wanted",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "year": 2008,
+    "imdbId": "0493464",
+    "tmdbId": 8909
+  },
+  {
+    "movieId": 60397,
+    "title": "Mamma Mia!",
+    "genres": [
+      "Comedy",
+      "Musical",
+      "Romance"
+    ],
+    "year": 2008,
+    "imdbId": "0795421",
+    "tmdbId": 11631
+  },
+  {
+    "movieId": 60756,
+    "title": "Step Brothers",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 2008,
+    "imdbId": "0838283",
+    "tmdbId": 12133
+  },
+  {
+    "movieId": 60766,
+    "title": "Man on Wire",
+    "genres": [
+      "Documentary"
+    ],
+    "year": 2008,
+    "imdbId": "1155592",
+    "tmdbId": 14048
+  },
+  {
+    "movieId": 61132,
+    "title": "Tropic Thunder",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "War"
+    ],
+    "year": 2008,
+    "imdbId": "0942385",
+    "tmdbId": 7446
+  },
+  {
+    "movieId": 61350,
+    "title": "Babylon A.D.",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 2008,
+    "imdbId": "0364970",
+    "tmdbId": 9381
+  },
+  {
+    "movieId": 62250,
+    "title": "Gomorrah (Gomorra)",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "year": 2008,
+    "imdbId": "0929425",
+    "tmdbId": 8882
+  },
+  {
+    "movieId": 62434,
+    "title": "Zack and Miri Make a Porno",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 2008,
+    "imdbId": "1007028",
+    "tmdbId": 10358
+  },
+  {
+    "movieId": 62999,
+    "title": "Madagascar: Escape 2 Africa",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Animation",
+      "Children",
+      "Comedy",
+      "IMAX"
+    ],
+    "year": 2008,
+    "imdbId": "0479952",
+    "tmdbId": 10527
+  },
+  {
+    "movieId": 63082,
+    "title": "Slumdog Millionaire",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Romance"
+    ],
+    "year": 2008,
+    "imdbId": "1010048",
+    "tmdbId": 12405
+  },
+  {
+    "movieId": 63853,
+    "title": "Australia",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "War",
+      "Western"
+    ],
+    "year": 2008,
+    "imdbId": "0455824",
+    "tmdbId": 6972
+  },
+  {
+    "movieId": 64231,
+    "title": "Punisher: War Zone",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 2008,
+    "imdbId": "0450314",
+    "tmdbId": 13056
+  },
+  {
+    "movieId": 64614,
+    "title": "Gran Torino",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "year": 2008,
+    "imdbId": "1205489",
+    "tmdbId": 13223
+  },
+  {
+    "movieId": 64839,
+    "title": "Wrestler, The",
+    "genres": [
+      "Drama"
+    ],
+    "year": 2008,
+    "imdbId": "1125849",
+    "tmdbId": 12163
+  },
+  {
+    "movieId": 65130,
+    "title": "Revolutionary Road",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "year": 2008,
+    "imdbId": "0959337",
+    "tmdbId": 4148
+  },
+  {
+    "movieId": 66509,
+    "title": "Funny People",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 2009,
+    "imdbId": "1201167",
+    "tmdbId": 20829
+  },
+  {
+    "movieId": 66665,
+    "title": "Away We Go",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 2009,
+    "imdbId": "1176740",
+    "tmdbId": 19255
+  },
+  {
+    "movieId": 67255,
+    "title": "Girl with the Dragon Tattoo, The (Män som hatar kvinnor)",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 2009,
+    "imdbId": "1132620",
+    "tmdbId": 15472
+  },
+  {
+    "movieId": 68157,
+    "title": "Inglourious Basterds",
+    "genres": [
+      "Action",
+      "Drama",
+      "War"
+    ],
+    "year": 2009,
+    "imdbId": "0361748",
+    "tmdbId": 16869
+  },
+  {
+    "movieId": 68358,
+    "title": "Star Trek",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "IMAX"
+    ],
+    "year": 2009,
+    "imdbId": "0796366",
+    "tmdbId": 13475
+  },
+  {
+    "movieId": 68954,
+    "title": "Up",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Drama"
+    ],
+    "year": 2009,
+    "imdbId": "1049413",
+    "tmdbId": 14160
+  },
+  {
+    "movieId": 69953,
+    "title": "9to5: Days in Porn (a.k.a. 9 to 5: Days in Porn)",
+    "genres": [
+      "Documentary"
+    ],
+    "year": 2008,
+    "imdbId": "1278293",
+    "tmdbId": 19929
+  },
+  {
+    "movieId": 70293,
+    "title": "Julie & Julia",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 2009,
+    "imdbId": "1135503",
+    "tmdbId": 24803
+  },
+  {
+    "movieId": 71033,
+    "title": "Secret in Their Eyes, The (El secreto de sus ojos)",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery",
+      "Romance",
+      "Thriller"
+    ],
+    "year": 2009,
+    "imdbId": "1305806",
+    "tmdbId": 25376
+  },
+  {
+    "movieId": 71579,
+    "title": "Education, An",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "year": 2009,
+    "imdbId": "1174732",
+    "tmdbId": 24684
+  },
+  {
+    "movieId": 72378,
+    "title": "2012",
+    "genres": [
+      "Action",
+      "Drama",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 2009,
+    "imdbId": "1190080",
+    "tmdbId": 14161
+  },
+  {
+    "movieId": 72605,
+    "title": "Brothers",
+    "genres": [
+      "Drama",
+      "Thriller",
+      "War"
+    ],
+    "year": 2009,
+    "imdbId": "0765010",
+    "tmdbId": 7445
+  },
+  {
+    "movieId": 72701,
+    "title": "Planet 51",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "year": 2009,
+    "imdbId": "0762125",
+    "tmdbId": 16866
+  },
+  {
+    "movieId": 73017,
+    "title": "Sherlock Holmes",
+    "genres": [
+      "Action",
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 2009,
+    "imdbId": "0988045",
+    "tmdbId": 10528
+  },
+  {
+    "movieId": 74458,
+    "title": "Shutter Island",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 2010,
+    "imdbId": "1130884",
+    "tmdbId": 11324
+  },
+  {
+    "movieId": 77455,
+    "title": "Exit Through the Gift Shop",
+    "genres": [
+      "Comedy",
+      "Documentary"
+    ],
+    "year": 2010,
+    "imdbId": "1587707",
+    "tmdbId": 39452
+  },
+  {
+    "movieId": 78499,
+    "title": "Toy Story 3",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Comedy",
+      "Fantasy",
+      "IMAX"
+    ],
+    "year": 2010,
+    "imdbId": "0435761",
+    "tmdbId": 10193
+  },
+  {
+    "movieId": 79006,
+    "title": "Empire of Dreams: The Story of the 'Star Wars' Trilogy",
+    "genres": [
+      "Documentary"
+    ],
+    "year": 2004,
+    "imdbId": "0416716",
+    "tmdbId": 76180
+  },
+  {
+    "movieId": 79057,
+    "title": "Predators",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 2010,
+    "imdbId": "1424381",
+    "tmdbId": 34851
+  },
+  {
+    "movieId": 79702,
+    "title": "Scott Pilgrim vs. the World",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Fantasy",
+      "Musical",
+      "Romance"
+    ],
+    "year": 2010,
+    "imdbId": "0446029",
+    "tmdbId": 22538
+  },
+  {
+    "movieId": 80463,
+    "title": "Social Network, The",
+    "genres": [
+      "Drama"
+    ],
+    "year": 2010,
+    "imdbId": "1285016",
+    "tmdbId": 37799
+  },
+  {
+    "movieId": 80862,
+    "title": "Catfish",
+    "genres": [
+      "Documentary",
+      "Mystery"
+    ],
+    "year": 2010,
+    "imdbId": "1584016",
+    "tmdbId": 42296
+  },
+  {
+    "movieId": 81191,
+    "title": "Waiting for 'Superman'",
+    "genres": [
+      "Documentary"
+    ],
+    "year": 2010,
+    "imdbId": "1566648",
+    "tmdbId": 39440
+  },
+  {
+    "movieId": 81591,
+    "title": "Black Swan",
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "year": 2010,
+    "imdbId": "0947798",
+    "tmdbId": 44214
+  },
+  {
+    "movieId": 81845,
+    "title": "King's Speech, The",
+    "genres": [
+      "Drama"
+    ],
+    "year": 2010,
+    "imdbId": "1504320",
+    "tmdbId": 45269
+  },
+  {
+    "movieId": 82169,
+    "title": "Chronicles of Narnia: The Voyage of the Dawn Treader, The",
+    "genres": [
+      "Adventure",
+      "Children",
+      "Fantasy"
+    ],
+    "year": 2010,
+    "imdbId": "0980970",
+    "tmdbId": 10140
+  },
+  {
+    "movieId": 82459,
+    "title": "True Grit",
+    "genres": [
+      "Western"
+    ],
+    "year": 2010,
+    "imdbId": "1403865",
+    "tmdbId": 44264
+  },
+  {
+    "movieId": 86835,
+    "title": "Priest",
+    "genres": [
+      "Action",
+      "Horror",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 2011,
+    "imdbId": "0822847",
+    "tmdbId": 38321
+  },
+  {
+    "movieId": 86892,
+    "title": "The Man from Nowhere",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "year": 2010,
+    "imdbId": "1527788",
+    "tmdbId": 51608
+  },
+  {
+    "movieId": 87520,
+    "title": "Transformers: Dark of the Moon",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "War",
+      "IMAX"
+    ],
+    "year": 2011,
+    "imdbId": "1399103",
+    "tmdbId": 38356
+  },
+  {
+    "movieId": 87529,
+    "title": "Your Highness",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "year": 2011,
+    "imdbId": "1240982",
+    "tmdbId": 38319
+  },
+  {
+    "movieId": 87869,
+    "title": "Horrible Bosses",
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "year": 2011,
+    "imdbId": "1499658",
+    "tmdbId": 51540
+  },
+  {
+    "movieId": 88108,
+    "title": "Monte Carlo",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Romance"
+    ],
+    "year": 2011,
+    "imdbId": "1067774",
+    "tmdbId": 59860
+  },
+  {
+    "movieId": 88140,
+    "title": "Captain America: The First Avenger",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Thriller",
+      "War"
+    ],
+    "year": 2011,
+    "imdbId": "0458339",
+    "tmdbId": 1771
+  },
+  {
+    "movieId": 88163,
+    "title": "Crazy, Stupid, Love.",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 2011,
+    "imdbId": "1570728",
+    "tmdbId": 50646
+  },
+  {
+    "movieId": 90531,
+    "title": "Shame",
+    "genres": [
+      "Drama"
+    ],
+    "year": 2011,
+    "imdbId": "1723811",
+    "tmdbId": 76025
+  },
+  {
+    "movieId": 91128,
+    "title": "Rum Diary, The",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 2011,
+    "imdbId": "0376136",
+    "tmdbId": 23514
+  },
+  {
+    "movieId": 91529,
+    "title": "Dark Knight Rises, The",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Crime",
+      "IMAX"
+    ],
+    "year": 2012,
+    "imdbId": "1345836",
+    "tmdbId": 49026
+  },
+  {
+    "movieId": 94503,
+    "title": "Decoy Bride, The",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 2011,
+    "imdbId": "1657299",
+    "tmdbId": 40161
+  },
+  {
+    "movieId": 94777,
+    "title": "Men in Black III (M.III.B.) (M.I.B.³)",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Sci-Fi",
+      "IMAX"
+    ],
+    "year": 2012,
+    "imdbId": "1409024",
+    "tmdbId": 41154
+  },
+  {
+    "movieId": 94959,
+    "title": "Moonrise Kingdom",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "year": 2012,
+    "imdbId": "1748122",
+    "tmdbId": 83666
+  },
+  {
+    "movieId": 95499,
+    "title": "Dragon Ball Z: Broly - The Legendary Super Saiyan (Doragon bôru Z 8: Moetsukiro!! Nessen retsusen-chô gekisen)",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Animation"
+    ],
+    "year": 1993,
+    "imdbId": "0142242",
+    "tmdbId": 34433
+  },
+  {
+    "movieId": 95720,
+    "title": "Watch, The",
+    "genres": [
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "year": 2012,
+    "imdbId": "1298649",
+    "tmdbId": 80035
+  },
+  {
+    "movieId": 96079,
+    "title": "Skyfall",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller",
+      "IMAX"
+    ],
+    "year": 2012,
+    "imdbId": "1074638",
+    "tmdbId": 37724
+  },
+  {
+    "movieId": 98961,
+    "title": "Zero Dark Thirty",
+    "genres": [
+      "Action",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 2012,
+    "imdbId": "1790885",
+    "tmdbId": 97630
+  },
+  {
+    "movieId": 99114,
+    "title": "Django Unchained",
+    "genres": [
+      "Action",
+      "Drama",
+      "Western"
+    ],
+    "year": 2012,
+    "imdbId": "1853728",
+    "tmdbId": 68718
+  },
+  {
+    "movieId": 102033,
+    "title": "Pain & Gain",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime"
+    ],
+    "year": 2013,
+    "imdbId": "1980209",
+    "tmdbId": 134374
+  },
+  {
+    "movieId": 102445,
+    "title": "Star Trek Into Darkness",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "IMAX"
+    ],
+    "year": 2013,
+    "imdbId": "1408101",
+    "tmdbId": 54138
+  },
+  {
+    "movieId": 103249,
+    "title": "World War Z",
+    "genres": [
+      "Action",
+      "Drama",
+      "Horror",
+      "IMAX"
+    ],
+    "year": 2013,
+    "imdbId": "0816711",
+    "tmdbId": 72190
+  },
+  {
+    "movieId": 103624,
+    "title": "Fruitvale Station",
+    "genres": [
+      "Drama"
+    ],
+    "year": 2013,
+    "imdbId": "2334649",
+    "tmdbId": 157354
+  },
+  {
+    "movieId": 104218,
+    "title": "Grown Ups 2",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 2013,
+    "imdbId": "2191701",
+    "tmdbId": 109418
+  },
+  {
+    "movieId": 106489,
+    "title": "Hobbit: The Desolation of Smaug, The",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "IMAX"
+    ],
+    "year": 2013,
+    "imdbId": "1170358",
+    "tmdbId": 57158
+  },
+  {
+    "movieId": 106927,
+    "title": "RoboGeisha (Robo-geisha)",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "year": 2009,
+    "imdbId": "1381512",
+    "tmdbId": 39260
+  },
+  {
+    "movieId": 107348,
+    "title": "Anchorman 2: The Legend Continues",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 2013,
+    "imdbId": "1229340",
+    "tmdbId": 109443
+  },
+  {
+    "movieId": 108729,
+    "title": "Enemy",
+    "genres": [
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 2013,
+    "imdbId": "2316411",
+    "tmdbId": 181886
+  },
+  {
+    "movieId": 110102,
+    "title": "Captain America: The Winter Soldier",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "IMAX"
+    ],
+    "year": 2014,
+    "imdbId": "1843866",
+    "tmdbId": 100402
+  },
+  {
+    "movieId": 110730,
+    "title": "Transcendence",
+    "genres": [
+      "Drama",
+      "Sci-Fi",
+      "IMAX"
+    ],
+    "year": 2014,
+    "imdbId": "2209764",
+    "tmdbId": 157353
+  },
+  {
+    "movieId": 111921,
+    "title": "The Fault in Our Stars",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "year": 2014,
+    "imdbId": "2582846",
+    "tmdbId": 222935
+  },
+  {
+    "movieId": 112556,
+    "title": "Gone Girl",
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "year": 2014,
+    "imdbId": "2267998",
+    "tmdbId": 210577
+  },
+  {
+    "movieId": 112818,
+    "title": "Purge: Anarchy, The",
+    "genres": [
+      "Action",
+      "Horror",
+      "Thriller"
+    ],
+    "year": 2014,
+    "imdbId": "2975578",
+    "tmdbId": 238636
+  },
+  {
+    "movieId": 119145,
+    "title": "Kingsman: The Secret Service",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Crime"
+    ],
+    "year": 2015,
+    "imdbId": "2802144",
+    "tmdbId": 207703
+  },
+  {
+    "movieId": 120799,
+    "title": "Terminator Genisys",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 2015,
+    "imdbId": "1340138",
+    "tmdbId": 87101
+  },
+  {
+    "movieId": 127198,
+    "title": "Dope",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 2015,
+    "imdbId": "3850214",
+    "tmdbId": 308639
+  },
+  {
+    "movieId": 132796,
+    "title": "San Andreas",
+    "genres": [
+      "Action",
+      "Drama",
+      "Thriller"
+    ],
+    "year": 2015,
+    "imdbId": "2126355",
+    "tmdbId": 254128
+  },
+  {
+    "movieId": 135133,
+    "title": "The Hunger Games: Mockingjay - Part 2",
+    "genres": [
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "year": 2015,
+    "imdbId": "1951266",
+    "tmdbId": 131634
+  },
+  {
+    "movieId": 136564,
+    "title": "Macbeth",
+    "genres": [
+      "Drama"
+    ],
+    "year": 2015,
+    "imdbId": "2884018",
+    "tmdbId": 225728
+  },
+  {
+    "movieId": 140711,
+    "title": "American Ultra",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 2015,
+    "imdbId": "3316948",
+    "tmdbId": 261392
+  },
+  {
+    "movieId": 145951,
+    "title": "Bloodsport: The Dark Kumite",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "year": 1999,
+    "imdbId": "0172184",
+    "tmdbId": 36693
+  },
+  {
+    "movieId": 149406,
+    "title": "Kung Fu Panda 3",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Animation"
+    ],
+    "year": 2016,
+    "imdbId": "2267968",
+    "tmdbId": 140300
+  },
+  {
+    "movieId": 152077,
+    "title": "10 Cloverfield Lane",
+    "genres": [
+      "Thriller"
+    ],
+    "year": 2016,
+    "imdbId": "1179933",
+    "tmdbId": 333371
+  },
+  {
+    "movieId": 158238,
+    "title": "The Nice Guys",
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 2016,
+    "imdbId": "3799694",
+    "tmdbId": 290250
+  },
+  {
+    "movieId": 162344,
+    "title": "Tom Segura: Mostly Stories",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 2016,
+    "imdbId": "4970632",
+    "tmdbId": 376482
+  },
+  {
+    "movieId": 167018,
+    "title": "Why Him?",
+    "genres": [
+      "Comedy"
+    ],
+    "year": 2016,
+    "imdbId": "4501244",
+    "tmdbId": 356305
+  },
+  {
+    "movieId": 167538,
+    "title": "Microwave Massacre",
+    "genres": [
+      "Horror"
+    ],
+    "year": 1983,
+    "imdbId": "0085937",
+    "tmdbId": 87852
+  },
+  {
+    "movieId": 168250,
+    "title": "Get Out",
+    "genres": [
+      "Horror"
+    ],
+    "year": 2017,
+    "imdbId": "5052448",
+    "tmdbId": 419430
+  },
+  {
+    "movieId": 168266,
+    "title": "T2: Trainspotting",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "year": 2017,
+    "imdbId": "2763304",
+    "tmdbId": 180863
+  },
+  {
+    "movieId": 174053,
+    "title": "Black Mirror: White Christmas",
+    "genres": [
+      "Drama",
+      "Horror",
+      "Mystery",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 2014,
+    "imdbId": "3973198",
+    "tmdbId": 374430
+  },
+  {
+    "movieId": 175569,
+    "title": "Wind River",
+    "genres": [
+      "Action",
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 2017,
+    "imdbId": "5362988",
+    "tmdbId": 395834
+  },
+  {
+    "movieId": 187593,
+    "title": "Deadpool 2",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "year": 2018,
+    "imdbId": "5463162",
+    "tmdbId": 383498
+  }
+]
